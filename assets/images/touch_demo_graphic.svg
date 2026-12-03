@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260">
+  <defs>
+    <!-- Background Glow -->
+    <radialGradient id="targetGlow" cx="45%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#C9CECB" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#C9CECB" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#C9CECB" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Finger Gradient -->
+    <linearGradient id="handGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#959B98"/>
+    </linearGradient>
+    <linearGradient id="rippleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A8D936"/>
+      <stop offset="100%" stop-color="#C9CECB"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ambient target backlight -->
+  <circle cx="150" cy="100" r="95" fill="url(#targetGlow)"/>
+
+  <!-- Optical Visual Target (Concentric Sensory Target) -->
+  <circle cx="150" cy="100" r="68" fill="none" stroke="#C9CECB" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="150" cy="100" r="50" fill="#111315" stroke="#C9CECB" stroke-width="3"/>
+  <circle cx="150" cy="100" r="32" fill="#1C2023" stroke="#A8D936" stroke-width="2"/>
+  
+  <!-- Optical Crosshair Marks -->
+  <line x1="150" y1="24" x2="150" y2="40" stroke="#C9CECB" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="150" y1="160" x2="150" y2="176" stroke="#C9CECB" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="74" y1="100" x2="90" y2="100" stroke="#C9CECB" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="210" y1="100" x2="226" y2="100" stroke="#C9CECB" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Center Bullseye -->
+  <circle cx="150" cy="100" r="16" fill="#A8D936"/>
+  <circle cx="150" cy="100" r="7" fill="#FFFFFF"/>
+
+  <!-- Touch Ripple Waves -->
+  <circle cx="150" cy="100" r="28" fill="none" stroke="url(#rippleGrad)" stroke-width="2" opacity="0.8"/>
+  <circle cx="150" cy="100" r="42" fill="none" stroke="url(#rippleGrad)" stroke-width="1.5" opacity="0.45"/>
+
+  <!-- Touch Contact Highlight Star/Burst -->
+  <circle cx="150" cy="100" r="4" fill="#A8D936"/>
+  <line x1="144" y1="100" x2="156" y2="100" stroke="#FFFFFF" stroke-width="1.5"/>
+  <line x1="150" y1="94" x2="150" y2="106" stroke="#FFFFFF" stroke-width="1.5"/>
+
+  <!-- Hand/Finger Touch Gesture (Approaching from bottom-right) -->
+  <g transform="translate(148, 98) rotate(32)">
+    <!-- Touchpoint shadow -->
+    <ellipse cx="2" cy="4" rx="8" ry="12" fill="#C9CECB" opacity="0.3"/>
+    
+    <!-- Index Finger -->
+    <path d="M -8,0 C -8,-10 8,-10 8,0 L 9,90 C 9,98 -9,98 -9,90 Z" fill="url(#handGrad)"/>
+    <!-- Fingernail -->
+    <ellipse cx="0" cy="-2" rx="4.5" ry="6" fill="#F8FAFC" opacity="0.8"/>
+    <!-- Knuckle crease -->
+    <line x1="-6" y1="28" x2="6" y2="28" stroke="#64748B" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="-7" y1="62" x2="7" y2="62" stroke="#64748B" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- Hand base silhouette -->
+    <path d="M -18,85 C -25,98 -30,135 -30,150 L 35,150 C 35,135 28,102 20,85 Z" fill="#64748B" opacity="0.9"/>
+  </g>
+</svg>

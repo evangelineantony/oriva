@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300">
+  <!-- ORIVA Module 2: 3-Stage Similar Concentric-Ring Contrast Sensitivity Demonstration (pure vector, no SVG <text>) -->
+
+  <!-- Stage 1: Clear Contrast Target vs Subtle Concentric Distractors -->
+  <g transform="translate(30, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+
+    <!-- Top Circle: TARGET (High Contrast Concentric Rings + Red Highlight) -->
+    <g transform="translate(130, 62)">
+      <circle cx="0" cy="0" r="30" fill="#3D3D3D"/>
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#6E6E6E" stroke-width="4.5"/>
+      <circle cx="0" cy="0" r="15" fill="none" stroke="#1E1E1E" stroke-width="4.5"/>
+      <circle cx="0" cy="0" r="7" fill="#6E6E6E"/>
+      <circle cx="0" cy="0" r="35" fill="none" stroke="#D94B35" stroke-width="3" stroke-dasharray="6 4"/>
+    </g>
+    <!-- Distractors with Faint Concentric Rings -->
+    <g transform="translate(74, 114)">
+      <circle cx="0" cy="0" r="30" fill="#3D3D3D"/>
+      <circle cx="0" cy="0" r="23" fill="none" stroke="#454545" stroke-width="4"/>
+      <circle cx="0" cy="0" r="13" fill="none" stroke="#353535" stroke-width="4"/>
+    </g>
+    <g transform="translate(186, 114)">
+      <circle cx="0" cy="0" r="30" fill="#3D3D3D"/>
+      <circle cx="0" cy="0" r="23" fill="none" stroke="#454545" stroke-width="4"/>
+      <circle cx="0" cy="0" r="13" fill="none" stroke="#353535" stroke-width="4"/>
+    </g>
+    <g transform="translate(130, 166)">
+      <circle cx="0" cy="0" r="30" fill="#3D3D3D"/>
+      <circle cx="0" cy="0" r="23" fill="none" stroke="#454545" stroke-width="4"/>
+      <circle cx="0" cy="0" r="13" fill="none" stroke="#353535" stroke-width="4"/>
+    </g>
+
+    <!-- Tap Finger Icon -->
+    <g transform="translate(154, 72) rotate(24)">
+      <path d="M -8,0 C -8,-10 8,-10 8,0 L 9,54 C 9,61 -9,61 -9,54 Z" fill="#F1E5CE" stroke="#35483D" stroke-width="2.5"/>
+      <ellipse cx="0" cy="-2" rx="4" ry="5" fill="#D94B35"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 304 150 L 336 150" stroke="#D94B35" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="326,140 338,150 326,160" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 2: Medium Contrast -->
+  <g transform="translate(350, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+
+    <g transform="translate(130, 62)">
+      <circle cx="0" cy="0" r="30" fill="#3D3D3D"/>
+      <circle cx="0" cy="0" r="23" fill="none" stroke="#454545" stroke-width="4"/>
+      <circle cx="0" cy="0" r="13" fill="none" stroke="#353535" stroke-width="4"/>
+    </g>
+    <g transform="translate(74, 114)">
+      <circle cx="0" cy="0" r="30" fill="#3D3D3D"/>
+      <circle cx="0" cy="0" r="23" fill="none" stroke="#454545" stroke-width="4"/>
+      <circle cx="0" cy="0" r="13" fill="none" stroke="#353535" stroke-width="4"/>
+    </g>
+    <g transform="translate(186, 114)">
+      <circle cx="0" cy="0" r="30" fill="#3D3D3D"/>
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#565656" stroke-width="4.5"/>
+      <circle cx="0" cy="0" r="15" fill="none" stroke="#292929" stroke-width="4.5"/>
+      <circle cx="0" cy="0" r="7" fill="#565656"/>
+      <circle cx="0" cy="0" r="35" fill="none" stroke="#D94B35" stroke-width="2.5" stroke-dasharray="6 4"/>
+    </g>
+    <g transform="translate(130, 166)">
+      <circle cx="0" cy="0" r="30" fill="#3D3D3D"/>
+      <circle cx="0" cy="0" r="23" fill="none" stroke="#454545" stroke-width="4"/>
+      <circle cx="0" cy="0" r="13" fill="none" stroke="#353535" stroke-width="4"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 624 150 L 656 150" stroke="#D94B35" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="646,140 658,150 646,160" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 3: Subtle Contrast -->
+  <g transform="translate(670, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+
+    <g transform="translate(130, 62)">
+      <circle cx="0" cy="0" r="30" fill="#3D3D3D"/>
+      <circle cx="0" cy="0" r="23" fill="none" stroke="#434343" stroke-width="4"/>
+      <circle cx="0" cy="0" r="13" fill="none" stroke="#373737" stroke-width="4"/>
+    </g>
+    <g transform="translate(74, 114)">
+      <circle cx="0" cy="0" r="30" fill="#3D3D3D"/>
+      <circle cx="0" cy="0" r="23" fill="none" stroke="#434343" stroke-width="4"/>
+      <circle cx="0" cy="0" r="13" fill="none" stroke="#373737" stroke-width="4"/>
+    </g>
+    <g transform="translate(186, 114)">
+      <circle cx="0" cy="0" r="30" fill="#3D3D3D"/>
+      <circle cx="0" cy="0" r="23" fill="none" stroke="#434343" stroke-width="4"/>
+      <circle cx="0" cy="0" r="13" fill="none" stroke="#373737" stroke-width="4"/>
+    </g>
+    <g transform="translate(130, 166)">
+      <circle cx="0" cy="0" r="30" fill="#3D3D3D"/>
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#494949" stroke-width="4.5"/>
+      <circle cx="0" cy="0" r="15" fill="none" stroke="#323232" stroke-width="4.5"/>
+      <circle cx="0" cy="0" r="7" fill="#494949"/>
+      <circle cx="0" cy="0" r="35" fill="none" stroke="#D94B35" stroke-width="2" stroke-dasharray="6 4"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+    </g>
+  </g>
+</svg>

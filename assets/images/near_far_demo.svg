@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300">
+  <!-- ORIVA Module 4: Near-Far Quickness Dual-Plane Illustration (no spiral circles, zero SVG text) -->
+
+  <!-- Card 1: Far Target Active -->
+  <g transform="translate(30, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+
+    <!-- Far Horizon Zone (Top Band - Small Optotype Tiles) -->
+    <rect x="28" y="28" width="204" height="58" rx="3" fill="#E6D7BA" stroke="#35483D" stroke-opacity="0.28" stroke-width="1"/>
+    <rect x="46" y="42" width="30" height="30" rx="2" fill="#35483D" fill-opacity="0.18" stroke="#35483D" stroke-width="1.5"/>
+    <!-- Active Far Tile (Sriracha Red) -->
+    <rect x="115" y="42" width="30" height="30" rx="2" fill="#D94B35" stroke="#24322A" stroke-width="2"/>
+    <rect x="124" y="51" width="12" height="12" rx="1" fill="#F1E5CE"/>
+    <rect x="184" y="42" width="30" height="30" rx="2" fill="#35483D" fill-opacity="0.18" stroke="#35483D" stroke-width="1.5"/>
+
+    <!-- Perspective Separator -->
+    <line x1="28" y1="100" x2="232" y2="100" stroke="#35483D" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+    <!-- Near Foreground Zone (Bottom Band - Large Optotype Tiles) -->
+    <rect x="34" y="122" width="54" height="54" rx="4" fill="#35483D" fill-opacity="0.15" stroke="#35483D" stroke-width="2"/>
+    <rect x="103" y="122" width="54" height="54" rx="4" fill="#35483D" fill-opacity="0.15" stroke="#35483D" stroke-width="2"/>
+    <rect x="172" y="122" width="54" height="54" rx="4" fill="#35483D" fill-opacity="0.15" stroke="#35483D" stroke-width="2"/>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 304 150 L 336 150" stroke="#D94B35" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="326,140 338,150 326,160" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Card 2: Near Target Active -->
+  <g transform="translate(350, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+
+    <rect x="28" y="28" width="204" height="58" rx="3" fill="#E6D7BA" stroke="#35483D" stroke-opacity="0.28" stroke-width="1"/>
+    <rect x="46" y="42" width="30" height="30" rx="2" fill="#35483D" fill-opacity="0.18" stroke="#35483D" stroke-width="1.5"/>
+    <rect x="115" y="42" width="30" height="30" rx="2" fill="#35483D" fill-opacity="0.18" stroke="#35483D" stroke-width="1.5"/>
+    <rect x="184" y="42" width="30" height="30" rx="2" fill="#35483D" fill-opacity="0.18" stroke="#35483D" stroke-width="1.5"/>
+
+    <line x1="28" y1="100" x2="232" y2="100" stroke="#35483D" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+    <rect x="34" y="122" width="54" height="54" rx="4" fill="#35483D" fill-opacity="0.15" stroke="#35483D" stroke-width="2"/>
+    <rect x="103" y="122" width="54" height="54" rx="4" fill="#35483D" fill-opacity="0.15" stroke="#35483D" stroke-width="2"/>
+    <!-- Active Near Tile -->
+    <rect x="172" y="122" width="54" height="54" rx="4" fill="#D94B35" stroke="#24322A" stroke-width="2.5"/>
+    <rect x="188" y="138" width="22" height="22" rx="2" fill="#F1E5CE"/>
+
+    <g transform="translate(194, 152) rotate(20)">
+      <path d="M -7,0 C -7,-9 7,-9 7,0 L 8,40 C 8,46 -8,46 -8,40 Z" fill="#F1E5CE" stroke="#24322A" stroke-width="2"/>
+      <ellipse cx="0" cy="-2" rx="3.5" ry="4.5" fill="#D94B35"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 624 150 L 656 150" stroke="#D94B35" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="646,140 658,150 646,160" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Card 3: Rapid 11-Level Tightened Targets -->
+  <g transform="translate(670, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+
+    <rect x="28" y="28" width="204" height="58" rx="3" fill="#E6D7BA" stroke="#35483D" stroke-opacity="0.28" stroke-width="1"/>
+    <!-- 5 smaller staggered far tiles -->
+    <rect x="34" y="44" width="22" height="22" rx="2" fill="#35483D" fill-opacity="0.2" stroke="#35483D" stroke-width="1.2"/>
+    <rect x="74" y="38" width="22" height="22" rx="2" fill="#D94B35" stroke="#24322A" stroke-width="1.8"/>
+    <rect x="119" y="50" width="22" height="22" rx="2" fill="#35483D" fill-opacity="0.2" stroke="#35483D" stroke-width="1.2"/>
+    <rect x="164" y="39" width="22" height="22" rx="2" fill="#35483D" fill-opacity="0.2" stroke="#35483D" stroke-width="1.2"/>
+    <rect x="204" y="48" width="22" height="22" rx="2" fill="#35483D" fill-opacity="0.2" stroke="#35483D" stroke-width="1.2"/>
+
+    <line x1="28" y1="100" x2="232" y2="100" stroke="#35483D" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+    <!-- Diagonal switch arrow showing rapid Far <-> Near switching -->
+    <path d="M 85 64 L 182 126" stroke="#D94B35" stroke-width="2.5" stroke-dasharray="4 3"/>
+
+    <rect x="30" y="128" width="38" height="38" rx="3" fill="#35483D" fill-opacity="0.15" stroke="#35483D" stroke-width="1.8"/>
+    <rect x="76" y="138" width="38" height="38" rx="3" fill="#35483D" fill-opacity="0.15" stroke="#35483D" stroke-width="1.8"/>
+    <rect x="122" y="124" width="38" height="38" rx="3" fill="#35483D" fill-opacity="0.15" stroke="#35483D" stroke-width="1.8"/>
+    <rect x="168" y="134" width="38" height="38" rx="3" fill="#35483D" fill-opacity="0.15" stroke="#35483D" stroke-width="1.8"/>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+    </g>
+  </g>
+</svg>

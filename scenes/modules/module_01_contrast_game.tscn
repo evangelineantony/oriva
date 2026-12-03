@@ -1,0 +1,464 @@
+[gd_scene load_steps=16 format=3 uid="uid://cm1gameplay001"]
+
+[ext_resource type="Script" path="res://scripts/modules/module_01_contrast_game.gd" id="1_script"]
+[ext_resource type="Theme" uid="uid://c5q3xoryva001" path="res://resources/theme/oryva_theme.tres" id="2_theme"]
+[ext_resource type="Texture2D" path="res://assets/icons/home_cream.svg" id="3_home"]
+[ext_resource type="Texture2D" path="res://assets/icons/exit_cream.svg" id="4_exit"]
+[ext_resource type="Texture2D" path="res://assets/icons/timer_cream.svg" id="5_timer"]
+[ext_resource type="Texture2D" path="res://assets/icons/pause_cream.svg" id="6_pause"]
+[ext_resource type="Script" path="res://scripts/modules/contrast_circle_button.gd" id="7_circle"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header"]
+bg_color = Color(0.207843, 0.282353, 0.239216, 1)
+border_width_bottom = 1
+border_color = Color(0.141176, 0.196078, 0.164706, 1)
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header_icon_btn"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.152941, 0.215686, 0.180392, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.4)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header_icon_btn_hover"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.247059, 0.333333, 0.286275, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.85)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_stimulus_canvas"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.207843, 0.282353, 0.239216, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_continue_btn"]
+content_margin_left = 32.0
+content_margin_top = 16.0
+content_margin_right = 32.0
+content_margin_bottom = 16.0
+bg_color = Color(0.85098, 0.294118, 0.207843, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_continue_btn_hover"]
+content_margin_left = 32.0
+content_margin_top = 16.0
+content_margin_right = 32.0
+content_margin_bottom = 16.0
+bg_color = Color(0.894118, 0.356863, 0.27451, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_modal"]
+content_margin_left = 48.0
+content_margin_top = 40.0
+content_margin_right = 48.0
+content_margin_bottom = 40.0
+bg_color = Color(0.207843, 0.282353, 0.239216, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.141176, 0.196078, 0.164706, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_secondary_btn"]
+content_margin_left = 28.0
+content_margin_top = 14.0
+content_margin_right = 28.0
+content_margin_bottom = 14.0
+bg_color = Color(0.152941, 0.215686, 0.180392, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.55)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[node name="Module01ContrastGame" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.945098, 0.898039, 0.807843, 1)
+
+[node name="HeaderPanel" type="Panel" parent="."]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 72.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_header")
+
+[node name="HeaderHBox" type="HBoxContainer" parent="HeaderPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = -240.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="BackBtn" type="Button" parent="HeaderPanel/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(46, 42)
+layout_mode = 2
+size_flags_vertical = 4
+tooltip_text = "Return to Instructions"
+theme_override_styles/normal = SubResource("StyleBoxFlat_header_icon_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_header_icon_btn_hover")
+icon = ExtResource("3_home")
+icon_alignment = 1
+
+[node name="ExitBtn" type="Button" parent="HeaderPanel/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(46, 42)
+layout_mode = 2
+size_flags_vertical = 4
+tooltip_text = "Exit Module"
+theme_override_styles/normal = SubResource("StyleBoxFlat_header_icon_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_header_icon_btn_hover")
+icon = ExtResource("4_exit")
+icon_alignment = 1
+
+[node name="SpacerLeft" type="Control" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HeaderTitleLabel" type="Label" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 18
+text = "MODULE 1: CONTRAST SENSITIVITY"
+vertical_alignment = 1
+
+[node name="SpacerRight" type="Control" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TimerContainer" type="HBoxContainer" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 2
+
+[node name="TimerIcon" type="TextureRect" parent="HeaderPanel/HeaderHBox/TimerContainer"]
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("5_timer")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TimerLabel" type="Label" parent="HeaderPanel/HeaderHBox/TimerContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 19
+text = "25:00"
+vertical_alignment = 1
+
+[node name="PauseBtn" type="Button" parent="HeaderPanel/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(118, 42)
+layout_mode = 2
+size_flags_vertical = 4
+tooltip_text = "Pause Assessment"
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_colors/font_hover_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("StyleBoxFlat_header_icon_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_header_icon_btn_hover")
+text = "PAUSE"
+icon = ExtResource("6_pause")
+
+[node name="MainArena" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 72.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HUDContainer" type="VBoxContainer" parent="MainArena"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 20.0
+offset_bottom = 88.0
+grow_horizontal = 2
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="LevelHBox" type="HBoxContainer" parent="MainArena/HUDContainer"]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="LevelLabel" type="Label" parent="MainArena/HUDContainer/LevelHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.141176, 0.196078, 0.164706, 1)
+theme_override_font_sizes/font_size = 19
+text = "LEVEL 1 OF 3  •  INTRODUCTORY"
+
+[node name="Divider" type="Label" parent="MainArena/HUDContainer/LevelHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85098, 0.294118, 0.207843, 1)
+theme_override_font_sizes/font_size = 19
+text = "•"
+
+[node name="TrialsLabel" type="Label" parent="MainArena/HUDContainer/LevelHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.207843, 0.282353, 0.239216, 1)
+theme_override_font_sizes/font_size = 18
+text = "TRIAL 1 OF 5"
+
+[node name="StatusBanner" type="Label" parent="MainArena/HUDContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.207843, 0.282353, 0.239216, 1)
+theme_override_font_sizes/font_size = 16
+text = "Select the circle with concentric rings."
+horizontal_alignment = 1
+
+[node name="StimulusCanvas" type="Panel" parent="MainArena"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 72.0
+offset_top = 104.0
+offset_right = -72.0
+offset_bottom = -32.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_stimulus_canvas")
+
+[node name="DiamondField" type="Control" parent="MainArena"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 72.0
+offset_top = 104.0
+offset_right = -72.0
+offset_bottom = -32.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TargetBtn" type="Button" parent="MainArena/DiamondField"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 220)
+layout_mode = 0
+offset_right = 220.0
+offset_bottom = 220.0
+pivot_offset = Vector2(110, 110)
+script = ExtResource("7_circle")
+
+[node name="DistractorBtn0" type="Button" parent="MainArena/DiamondField"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 220)
+layout_mode = 0
+offset_right = 220.0
+offset_bottom = 220.0
+pivot_offset = Vector2(110, 110)
+script = ExtResource("7_circle")
+
+[node name="DistractorBtn1" type="Button" parent="MainArena/DiamondField"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 220)
+layout_mode = 0
+offset_right = 220.0
+offset_bottom = 220.0
+pivot_offset = Vector2(110, 110)
+script = ExtResource("7_circle")
+
+[node name="DistractorBtn2" type="Button" parent="MainArena/DiamondField"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 220)
+layout_mode = 0
+offset_right = 220.0
+offset_bottom = 220.0
+pivot_offset = Vector2(110, 110)
+script = ExtResource("7_circle")
+
+[node name="ModalOverlay" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PauseModal" type="PanelContainer" parent="ModalOverlay"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(580, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_modal")
+
+[node name="PauseVBox" type="VBoxContainer" parent="ModalOverlay/PauseModal"]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="PauseTitle" type="Label" parent="ModalOverlay/PauseModal/PauseVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 32
+text = "ASSESSMENT PAUSED"
+horizontal_alignment = 1
+
+[node name="PauseSubtitle" type="Label" parent="ModalOverlay/PauseModal/PauseVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_font_sizes/font_size = 18
+text = "Assessment timer paused. Select Resume to continue."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PauseBtns" type="HBoxContainer" parent="ModalOverlay/PauseModal/PauseVBox"]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="PauseExitBtn" type="Button" parent="ModalOverlay/PauseModal/PauseVBox/PauseBtns"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 58)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_secondary_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_header_icon_btn_hover")
+text = "EXIT MODULE"
+
+[node name="ResumeBtn" type="Button" parent="ModalOverlay/PauseModal/PauseVBox/PauseBtns"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 58)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_hover_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_continue_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_continue_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_continue_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_continue_btn_hover")
+text = "RESUME"
+
+[node name="ModuleCompleteModal" type="PanelContainer" parent="ModalOverlay"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(760, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_modal")
+
+[node name="VBox" type="VBoxContainer" parent="ModalOverlay/ModuleCompleteModal"]
+layout_mode = 2
+theme_override_constants/separation = 22
+alignment = 1
+
+[node name="ModuleTitle" type="Label" parent="ModalOverlay/ModuleCompleteModal/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 32
+text = "MODULE 01 COMPLETED"
+horizontal_alignment = 1
+
+[node name="ModuleModalSummary" type="Label" parent="ModalOverlay/ModuleCompleteModal/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_constants/line_spacing = 6
+theme_override_font_sizes/font_size = 18
+text = "Contrast Sensitivity Threshold Calibrated: 100% Accuracy
+All 3 levels completed successfully. Results saved to participant session."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="ContinueBtn" type="Button" parent="ModalOverlay/ModuleCompleteModal/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(380, 62)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_pressed_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_hover_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_focus_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("StyleBoxFlat_continue_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_continue_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_continue_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_continue_btn_hover")
+text = "CONTINUE TO MODULE 2"

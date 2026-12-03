@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300">
+  <!-- ORIVA Module 5: Expanding 3x3 -> 5x5 -> 7x7 Perception Span Illustration (zero SVG text) -->
+
+  <!-- Stage 1: 3x3 Presentation (9 positions) -->
+  <g transform="translate(30, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <g transform="translate(46, 26)">
+      <rect x="0" y="0" width="50" height="50" rx="3" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.25" stroke-width="1"/>
+      <rect x="59" y="0" width="50" height="50" rx="3" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.25" stroke-width="1"/>
+      <rect x="118" y="0" width="50" height="50" rx="3" fill="#F1E5CE" stroke="#D94B35" stroke-width="2.5"/>
+      <circle cx="143" cy="25" r="10" fill="#D94B35"/>
+
+      <rect x="0" y="59" width="50" height="50" rx="3" fill="#F1E5CE" stroke="#D94B35" stroke-width="2.5"/>
+      <circle cx="25" cy="84" r="10" fill="#D94B35"/>
+      <rect x="59" y="59" width="50" height="50" rx="3" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.25" stroke-width="1"/>
+      <rect x="118" y="59" width="50" height="50" rx="3" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.25" stroke-width="1"/>
+
+      <rect x="0" y="118" width="50" height="50" rx="3" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.25" stroke-width="1"/>
+      <rect x="59" y="118" width="50" height="50" rx="3" fill="#F1E5CE" stroke="#D94B35" stroke-width="2.5"/>
+      <circle cx="84" cy="143" r="10" fill="#D94B35"/>
+      <rect x="118" y="118" width="50" height="50" rx="3" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.25" stroke-width="1"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 304 150 L 336 150" stroke="#D94B35" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="326,140 338,150 326,160" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 2: Expanding 5x5 Grid (25 positions, Retention Blank) -->
+  <g transform="translate(350, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <g transform="translate(44, 24)">
+      <!-- 5x5 cells (30px + 5px gap = 170px) -->
+      <rect x="0" y="0" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="35" y="0" width="30" height="30" rx="2" fill="#F1E5CE" stroke="#D94B35" stroke-width="2"/>
+      <rect x="70" y="0" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="105" y="0" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="140" y="0" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+
+      <rect x="0" y="35" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="35" y="35" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="70" y="35" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="105" y="35" width="30" height="30" rx="2" fill="#F1E5CE" stroke="#D94B35" stroke-width="2"/>
+      <rect x="140" y="35" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+
+      <rect x="0" y="70" width="30" height="30" rx="2" fill="#F1E5CE" stroke="#D94B35" stroke-width="2"/>
+      <rect x="35" y="70" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="70" y="70" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="105" y="70" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="140" y="70" width="30" height="30" rx="2" fill="#F1E5CE" stroke="#D94B35" stroke-width="2"/>
+
+      <rect x="0" y="105" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="35" y="105" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="70" y="105" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="105" y="105" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="140" y="105" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+
+      <rect x="0" y="140" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="35" y="140" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="70" y="140" width="30" height="30" rx="2" fill="#F1E5CE" stroke="#D94B35" stroke-width="2"/>
+      <rect x="105" y="140" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+      <rect x="140" y="140" width="30" height="30" rx="2" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.22"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 624 150 L 656 150" stroke="#D94B35" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="646,140 658,150 646,160" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 3: High Span 7x7 Grid & Recall Tap (up to 9x9 = 81 positions) -->
+  <g transform="translate(670, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <g transform="translate(45, 24)">
+      <!-- Compact 7x7 Lattice Frame + Selected Sriracha Positions -->
+      <rect x="0" y="0" width="170" height="170" rx="3" fill="#27372E" stroke="#F1E5CE" stroke-opacity="0.30" stroke-width="1.2"/>
+      <g stroke="#F1E5CE" stroke-opacity="0.16" stroke-width="1">
+        <line x1="24" y1="0" x2="24" y2="170"/><line x1="48" y1="0" x2="48" y2="170"/>
+        <line x1="72" y1="0" x2="72" y2="170"/><line x1="97" y1="0" x2="97" y2="170"/>
+        <line x1="121" y1="0" x2="121" y2="170"/><line x1="145" y1="0" x2="145" y2="170"/>
+        <line x1="0" y1="24" x2="170" y2="24"/><line x1="0" y1="48" x2="170" y2="48"/>
+        <line x1="0" y1="72" x2="170" y2="72"/><line x1="0" y1="97" x2="170" y2="97"/>
+        <line x1="0" y1="121" x2="170" y2="121"/><line x1="0" y1="145" x2="170" y2="145"/>
+      </g>
+      <!-- Highlighted Recalled Nodes -->
+      <rect x="26" y="2" width="20" height="20" rx="2" fill="#D94B35" stroke="#F1E5CE" stroke-width="1.5"/>
+      <rect x="123" y="26" width="20" height="20" rx="2" fill="#D94B35" stroke="#F1E5CE" stroke-width="1.5"/>
+      <rect x="2" y="74" width="20" height="20" rx="2" fill="#D94B35" stroke="#F1E5CE" stroke-width="1.5"/>
+      <rect x="74" y="74" width="20" height="20" rx="2" fill="#D94B35" stroke="#F1E5CE" stroke-width="1.5"/>
+      <rect x="147" y="99" width="20" height="20" rx="2" fill="#D94B35" stroke="#F1E5CE" stroke-width="1.5"/>
+      <rect x="50" y="123" width="20" height="20" rx="2" fill="#D94B35" stroke="#F1E5CE" stroke-width="1.5"/>
+      <rect x="99" y="147" width="20" height="20" rx="2" fill="#D94B35" stroke="#F1E5CE" stroke-width="1.5"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+    </g>
+  </g>
+</svg>

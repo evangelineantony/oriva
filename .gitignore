@@ -1,0 +1,19 @@
+# Godot generated files
+.godot/
+
+# Node.js dependencies
+node_modules/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Demo credentials - keep out of public repository
+data/demo_credentials.json
+
+# Temporary and operating system files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

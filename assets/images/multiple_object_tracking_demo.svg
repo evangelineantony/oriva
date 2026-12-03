@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="motDemoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a121e"/>
+      <stop offset="100%" stop-color="#050910"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Panel Background -->
+  <rect width="880" height="340" rx="12" fill="url(#motDemoBg)"/>
+  <rect width="878" height="338" x="1" y="1" rx="11" fill="none" stroke="#1b2a3f" stroke-width="2"/>
+
+  <!-- Step 1: Target Highlighting -->
+  <g transform="translate(35, 45)">
+    <rect width="230" height="230" rx="8" fill="#000000" stroke="#1c2b3d" stroke-width="1.5"/>
+    <text x="115" y="26" fill="#00E5FF" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" font-weight="bold">1. TARGET HIGHLIGHT</text>
+    
+    <!-- Target 1 (Highlighted Cyan) -->
+    <circle cx="55" cy="80" r="18" fill="#082032" stroke="#00E5FF" stroke-width="3"/>
+    <circle cx="55" cy="80" r="10" fill="#00E5FF"/>
+    <text x="55" y="112" fill="#00E5FF" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle" font-weight="bold">TARGET</text>
+
+    <!-- Distractor 1 -->
+    <circle cx="170" cy="70" r="15" fill="#141c28" stroke="#334760" stroke-width="2"/>
+    <circle cx="170" cy="70" r="7" fill="#889bb0"/>
+
+    <!-- Distractor 2 -->
+    <circle cx="70" cy="160" r="15" fill="#141c28" stroke="#334760" stroke-width="2"/>
+    <circle cx="70" cy="160" r="7" fill="#889bb0"/>
+
+    <!-- Target 2 (Highlighted Cyan) -->
+    <circle cx="165" cy="155" r="18" fill="#082032" stroke="#00E5FF" stroke-width="3"/>
+    <circle cx="165" cy="155" r="10" fill="#00E5FF"/>
+    <text x="165" y="187" fill="#00E5FF" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle" font-weight="bold">TARGET</text>
+
+    <!-- Distractor 3 -->
+    <circle cx="115" cy="115" r="15" fill="#141c28" stroke="#334760" stroke-width="2"/>
+    <circle cx="115" cy="115" r="7" fill="#889bb0"/>
+
+    <text x="115" y="215" fill="#7d95b5" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">Remember highlighted targets</text>
+  </g>
+
+  <!-- Transition Arrow 1 -->
+  <path d="M 280 160 L 315 160" stroke="#00E5FF" stroke-width="2" stroke-dasharray="4,3"/>
+  <polygon points="320,160 312,156 312,164" fill="#00E5FF"/>
+
+  <!-- Step 2: Identical Motion Phase -->
+  <g transform="translate(325, 45)">
+    <rect width="230" height="230" rx="8" fill="#000000" stroke="#1c2b3d" stroke-width="1.5"/>
+    <text x="115" y="26" fill="#39FF88" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" font-weight="bold">2. DYNAMIC MOTION</text>
+
+    <!-- Path Trails (Smooth Bezier) -->
+    <path d="M 55 80 Q 110 50 150 100 T 175 165" fill="none" stroke="#23354a" stroke-width="1.5" stroke-dasharray="3,3"/>
+    <path d="M 165 155 Q 120 180 80 130 T 60 75" fill="none" stroke="#23354a" stroke-width="1.5" stroke-dasharray="3,3"/>
+    <path d="M 170 70 Q 140 120 100 90 T 75 160" fill="none" stroke="#23354a" stroke-width="1.5" stroke-dasharray="3,3"/>
+
+    <!-- All Objects are strictly identical during motion -->
+    <circle cx="175" cy="165" r="16" fill="#162232" stroke="#486588" stroke-width="2"/>
+    <circle cx="175" cy="165" r="8" fill="#c0d4ec"/>
+
+    <circle cx="60" cy="75" r="16" fill="#162232" stroke="#486588" stroke-width="2"/>
+    <circle cx="60" cy="75" r="8" fill="#c0d4ec"/>
+
+    <circle cx="75" cy="160" r="16" fill="#162232" stroke="#486588" stroke-width="2"/>
+    <circle cx="75" cy="160" r="8" fill="#c0d4ec"/>
+
+    <circle cx="130" cy="85" r="16" fill="#162232" stroke="#486588" stroke-width="2"/>
+    <circle cx="130" cy="85" r="8" fill="#c0d4ec"/>
+
+    <circle cx="115" cy="140" r="16" fill="#162232" stroke="#486588" stroke-width="2"/>
+    <circle cx="115" cy="140" r="8" fill="#c0d4ec"/>
+
+    <text x="115" y="215" fill="#7d95b5" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">All objects identical in motion</text>
+  </g>
+
+  <!-- Transition Arrow 2 -->
+  <path d="M 570 160 L 605 160" stroke="#39FF88" stroke-width="2" stroke-dasharray="4,3"/>
+  <polygon points="610,160 602,156 602,164" fill="#39FF88"/>
+
+  <!-- Step 3: Selection & Confirmation -->
+  <g transform="translate(615, 45)">
+    <rect width="230" height="230" rx="8" fill="#000000" stroke="#1c2b3d" stroke-width="1.5"/>
+    <text x="115" y="26" fill="#39FF88" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" font-weight="bold">3. RECALL &amp; CONFIRM</text>
+
+    <!-- Stopped identical objects with user selection indicators -->
+    <!-- Selected Target 1 (Green Ring) -->
+    <circle cx="175" cy="165" r="20" fill="#082a18" stroke="#39FF88" stroke-width="3"/>
+    <circle cx="175" cy="165" r="9" fill="#39FF88"/>
+    <polyline points="168,165 173,170 183,160" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Selected Target 2 (Green Ring) -->
+    <circle cx="60" cy="75" r="20" fill="#082a18" stroke="#39FF88" stroke-width="3"/>
+    <circle cx="60" cy="75" r="9" fill="#39FF88"/>
+    <polyline points="53,75 58,80 68,70" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Unselected Objects -->
+    <circle cx="75" cy="160" r="16" fill="#162232" stroke="#486588" stroke-width="2"/>
+    <circle cx="75" cy="160" r="8" fill="#c0d4ec"/>
+
+    <circle cx="130" cy="85" r="16" fill="#162232" stroke="#486588" stroke-width="2"/>
+    <circle cx="130" cy="85" r="8" fill="#c0d4ec"/>
+
+    <circle cx="115" cy="140" r="16" fill="#162232" stroke="#486588" stroke-width="2"/>
+    <circle cx="115" cy="140" r="8" fill="#c0d4ec"/>
+
+    <!-- Mini Confirm Button Graphic -->
+    <rect x="65" y="195" width="100" height="24" rx="12" fill="#39FF88"/>
+    <text x="115" y="211" fill="#021408" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" font-weight="bold">CONFIRM</text>
+  </g>
+</svg>
+

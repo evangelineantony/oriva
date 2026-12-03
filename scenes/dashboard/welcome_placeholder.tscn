@@ -1,0 +1,217 @@
+[gd_scene load_steps=7 format=3 uid="uid://cxryva201welc"]
+
+[ext_resource type="Script" path="res://scripts/dashboard/welcome_placeholder.gd" id="1_script"]
+[ext_resource type="Theme" uid="uid://c5q3xoryva001" path="res://resources/theme/oryva_theme.tres" id="2_theme"]
+[ext_resource type="Texture2D" path="res://assets/images/oryva_logo.svg" id="3_logo"]
+[ext_resource type="Texture2D" path="res://assets/icons/status_online.svg" id="4_status"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_badge"]
+content_margin_left = 24.0
+content_margin_top = 16.0
+content_margin_right = 24.0
+content_margin_bottom = 16.0
+bg_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.788235, 0.807843, 0.796078, 0.6)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_outline_btn"]
+content_margin_left = 24.0
+content_margin_top = 14.0
+content_margin_right = 24.0
+content_margin_bottom = 14.0
+bg_color = Color(0.14902, 0.168627, 0.180392, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.788235, 0.807843, 0.796078, 0.8)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="WelcomePlaceholder" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+
+[node name="TopBar" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 48.0
+offset_top = 32.0
+offset_right = -48.0
+offset_bottom = 72.0
+grow_horizontal = 2
+alignment = 1
+
+[node name="LogoSmall" type="TextureRect" parent="TopBar"]
+custom_minimum_size = Vector2(180, 40)
+layout_mode = 2
+texture = ExtResource("3_logo")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Spacer" type="Control" parent="TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="StatusContainer" type="HBoxContainer" parent="TopBar"]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 2
+
+[node name="StatusDot" type="TextureRect" parent="TopBar/StatusContainer"]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("4_status")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StatusLabel" type="Label" parent="TopBar/StatusContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.658824, 0.85098, 0.211765, 1)
+theme_override_font_sizes/font_size = 14
+text = "SESSION ACTIVE"
+vertical_alignment = 1
+
+[node name="CenterArea" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainCard" type="PanelContainer" parent="CenterArea"]
+custom_minimum_size = Vector2(680, 0)
+layout_mode = 2
+
+[node name="CardVBox" type="VBoxContainer" parent="CenterArea/MainCard"]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="TitleGroup" type="VBoxContainer" parent="CenterArea/MainCard/CardVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="WelcomeTitle" type="Label" parent="CenterArea/MainCard/CardVBox/TitleGroup"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.972549, 0.980392, 0.988235, 1)
+theme_override_font_sizes/font_size = 38
+text = "Welcome to ORYVA"
+horizontal_alignment = 1
+
+[node name="WelcomeSubtitle" type="Label" parent="CenterArea/MainCard/CardVBox/TitleGroup"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.788235, 0.807843, 0.796078, 1)
+theme_override_font_sizes/font_size = 18
+text = "Your visual performance journey starts here."
+horizontal_alignment = 1
+
+[node name="SessionBadge" type="PanelContainer" parent="CenterArea/MainCard/CardVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_badge")
+
+[node name="SessionVBox" type="VBoxContainer" parent="CenterArea/MainCard/CardVBox/SessionBadge"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="UserInfoLabel" type="Label" parent="CenterArea/MainCard/CardVBox/SessionBadge/SessionVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.788235, 0.807843, 0.796078, 1)
+theme_override_font_sizes/font_size = 16
+text = "Operator Session Active"
+horizontal_alignment = 1
+
+[node name="FacilityLabel" type="Label" parent="CenterArea/MainCard/CardVBox/SessionBadge/SessionVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.584314, 0.607843, 0.596078, 1)
+theme_override_font_sizes/font_size = 13
+text = "Station 01 (Touchscreen)"
+horizontal_alignment = 1
+
+[node name="InfoNote" type="Label" parent="CenterArea/MainCard/CardVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.584314, 0.607843, 0.596078, 1)
+theme_override_font_sizes/font_size = 14
+text = "Foundation established: Touchscreen-ready resolution scaling, local credentials engine, and transition controllers are initialized. Assessment modules will be enabled in Step 2."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="ActionRow" type="HBoxContainer" parent="CenterArea/MainCard/CardVBox"]
+layout_mode = 2
+alignment = 1
+
+[node name="LogoutBtn" type="Button" parent="CenterArea/MainCard/CardVBox/ActionRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 54)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.972549, 0.980392, 0.988235, 1)
+theme_override_colors/font_pressed_color = Color(0.658824, 0.85098, 0.211765, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_outline_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_outline_btn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_outline_btn")
+text = "LOG OUT"
+
+[node name="BottomBar" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 48.0
+offset_top = -54.0
+offset_right = -48.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 0
+alignment = 1
+
+[node name="VersionLabel" type="Label" parent="BottomBar"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.584314, 0.607843, 0.596078, 1)
+theme_override_font_sizes/font_size = 13
+text = "ORYVA v1.0 • Ready for Module Integration"
+
+[node name="Spacer" type="Control" parent="BottomBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="FullscreenHint" type="Label" parent="BottomBar"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.584314, 0.607843, 0.596078, 1)
+theme_override_font_sizes/font_size = 13
+text = "Press F11 for Fullscreen Mode"
+

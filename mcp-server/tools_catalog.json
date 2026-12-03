@@ -1,0 +1,3547 @@
+{
+  "find_unused_resources": {
+    "category": "analysis",
+    "description": "Godot MCP tool for find unused resources (Category: analysis)",
+    "parameters": {
+      "path": {
+        "required": false,
+        "type": "string"
+      },
+      "include_addons": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "analyze_signal_flow": {
+    "category": "analysis",
+    "description": "Godot MCP tool for analyze signal flow (Category: analysis)",
+    "parameters": {}
+  },
+  "analyze_scene_complexity": {
+    "category": "analysis",
+    "description": "Godot MCP tool for analyze scene complexity (Category: analysis)",
+    "parameters": {
+      "path": {
+        "required": false,
+        "type": "string"
+      }
+    }
+  },
+  "find_script_references": {
+    "category": "analysis",
+    "description": "Godot MCP tool for find script references (Category: analysis)",
+    "parameters": {
+      "query": {
+        "required": true,
+        "type": "string"
+      },
+      "path": {
+        "required": false,
+        "type": "string"
+      },
+      "include_addons": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "detect_circular_dependencies": {
+    "category": "analysis",
+    "description": "Godot MCP tool for detect circular dependencies (Category: analysis)",
+    "parameters": {
+      "path": {
+        "required": false,
+        "type": "string"
+      },
+      "include_addons": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "get_project_statistics": {
+    "category": "analysis",
+    "description": "Godot MCP tool for get project statistics (Category: analysis)",
+    "parameters": {
+      "path": {
+        "required": false,
+        "type": "string"
+      },
+      "include_addons": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "list_android_devices": {
+    "category": "android",
+    "description": "Godot MCP tool for list android devices (Category: android)",
+    "parameters": {}
+  },
+  "get_android_preset_info": {
+    "category": "android",
+    "description": "Godot MCP tool for get android preset info (Category: android)",
+    "parameters": {
+      "preset_name": {
+        "required": false,
+        "type": "string"
+      },
+      "preset_index": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  },
+  "deploy_to_android": {
+    "category": "android",
+    "description": "Godot MCP tool for deploy to android (Category: android)",
+    "parameters": {
+      "preset_name": {
+        "required": false,
+        "type": "string"
+      },
+      "device_serial": {
+        "required": false,
+        "type": "string"
+      },
+      "preset_index": {
+        "required": false,
+        "type": "integer"
+      },
+      "debug": {
+        "required": false,
+        "type": "boolean"
+      },
+      "launch": {
+        "required": false,
+        "type": "boolean"
+      },
+      "skip_export": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "list_animations": {
+    "category": "animation",
+    "description": "Godot MCP tool for list animations (Category: animation)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "create_animation": {
+    "category": "animation",
+    "description": "Godot MCP tool for create animation (Category: animation)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "name": {
+        "required": true,
+        "type": "string"
+      },
+      "loop_mode": {
+        "required": false,
+        "type": "integer"
+      },
+      "length": {
+        "required": false,
+        "type": "number"
+      }
+    }
+  },
+  "add_animation_track": {
+    "category": "animation",
+    "description": "Godot MCP tool for add animation track (Category: animation)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "animation": {
+        "required": true,
+        "type": "string"
+      },
+      "track_path": {
+        "required": true,
+        "type": "string"
+      },
+      "track_type": {
+        "required": false,
+        "type": "string"
+      },
+      "update_mode": {
+        "required": false,
+        "type": "string"
+      }
+    }
+  },
+  "set_animation_keyframe": {
+    "category": "animation",
+    "description": "Godot MCP tool for set animation keyframe (Category: animation)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "animation": {
+        "required": true,
+        "type": "string"
+      },
+      "track_index": {
+        "required": false,
+        "type": "integer"
+      },
+      "time": {
+        "required": false,
+        "type": "number"
+      },
+      "easing": {
+        "required": false,
+        "type": "number"
+      },
+      "value": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "get_animation_info": {
+    "category": "animation",
+    "description": "Godot MCP tool for get animation info (Category: animation)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "animation": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "remove_animation": {
+    "category": "animation",
+    "description": "Godot MCP tool for remove animation (Category: animation)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "name": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "create_animation_tree": {
+    "category": "animation_tree",
+    "description": "Godot MCP tool for create animation tree (Category: animation_tree)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "anim_player": {
+        "required": false,
+        "type": "string"
+      },
+      "name": {
+        "required": false,
+        "type": "string"
+      }
+    }
+  },
+  "get_animation_tree_structure": {
+    "category": "animation_tree",
+    "description": "Godot MCP tool for get animation tree structure (Category: animation_tree)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "add_state_machine_state": {
+    "category": "animation_tree",
+    "description": "Godot MCP tool for add state machine state (Category: animation_tree)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "state_name": {
+        "required": true,
+        "type": "string"
+      },
+      "state_machine_path": {
+        "required": false,
+        "type": "string"
+      },
+      "state_type": {
+        "required": false,
+        "type": "string"
+      },
+      "animation": {
+        "required": false,
+        "type": "string"
+      },
+      "position_x": {
+        "required": false,
+        "type": "number"
+      },
+      "position_y": {
+        "required": false,
+        "type": "number"
+      }
+    }
+  },
+  "remove_state_machine_state": {
+    "category": "animation_tree",
+    "description": "Godot MCP tool for remove state machine state (Category: animation_tree)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "state_name": {
+        "required": true,
+        "type": "string"
+      },
+      "state_machine_path": {
+        "required": false,
+        "type": "string"
+      }
+    }
+  },
+  "add_state_machine_transition": {
+    "category": "animation_tree",
+    "description": "Godot MCP tool for add state machine transition (Category: animation_tree)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "from_state": {
+        "required": true,
+        "type": "string"
+      },
+      "to_state": {
+        "required": true,
+        "type": "string"
+      },
+      "state_machine_path": {
+        "required": false,
+        "type": "string"
+      },
+      "switch_mode": {
+        "required": false,
+        "type": "string"
+      },
+      "advance_mode": {
+        "required": false,
+        "type": "string"
+      },
+      "advance_expression": {
+        "required": false,
+        "type": "string"
+      },
+      "xfade_time": {
+        "required": false,
+        "type": "number"
+      }
+    }
+  },
+  "remove_state_machine_transition": {
+    "category": "animation_tree",
+    "description": "Godot MCP tool for remove state machine transition (Category: animation_tree)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "from_state": {
+        "required": true,
+        "type": "string"
+      },
+      "to_state": {
+        "required": true,
+        "type": "string"
+      },
+      "state_machine_path": {
+        "required": false,
+        "type": "string"
+      }
+    }
+  },
+  "set_blend_tree_node": {
+    "category": "animation_tree",
+    "description": "Godot MCP tool for set blend tree node (Category: animation_tree)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "blend_tree_state": {
+        "required": true,
+        "type": "string"
+      },
+      "bt_node_name": {
+        "required": true,
+        "type": "string"
+      },
+      "bt_node_type": {
+        "required": true,
+        "type": "string"
+      },
+      "state_machine_path": {
+        "required": false,
+        "type": "string"
+      },
+      "animation": {
+        "required": false,
+        "type": "string"
+      },
+      "connect_to": {
+        "required": false,
+        "type": "string"
+      },
+      "connect_port": {
+        "required": false,
+        "type": "integer"
+      },
+      "position_x": {
+        "required": false,
+        "type": "number"
+      },
+      "position_y": {
+        "required": false,
+        "type": "number"
+      }
+    }
+  },
+  "set_tree_parameter": {
+    "category": "animation_tree",
+    "description": "Godot MCP tool for set tree parameter (Category: animation_tree)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "parameter": {
+        "required": true,
+        "type": "string"
+      },
+      "value": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "get_audio_bus_layout": {
+    "category": "audio",
+    "description": "Godot MCP tool for get audio bus layout (Category: audio)",
+    "parameters": {}
+  },
+  "add_audio_bus": {
+    "category": "audio",
+    "description": "Godot MCP tool for add audio bus (Category: audio)",
+    "parameters": {
+      "name": {
+        "required": true,
+        "type": "string"
+      },
+      "send": {
+        "required": false,
+        "type": "string"
+      },
+      "at_position": {
+        "required": false,
+        "type": "integer"
+      },
+      "volume_db": {
+        "required": false,
+        "type": "number"
+      },
+      "solo": {
+        "required": false,
+        "type": "boolean"
+      },
+      "mute": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "set_audio_bus": {
+    "category": "audio",
+    "description": "Godot MCP tool for set audio bus (Category: audio)",
+    "parameters": {
+      "name": {
+        "required": true,
+        "type": "string"
+      },
+      "send": {
+        "required": false,
+        "type": "string"
+      },
+      "volume_db": {
+        "required": false,
+        "type": "number"
+      },
+      "solo": {
+        "required": false,
+        "type": "boolean"
+      },
+      "mute": {
+        "required": false,
+        "type": "boolean"
+      },
+      "bypass_effects": {
+        "required": false,
+        "type": "boolean"
+      },
+      "rename": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "add_audio_bus_effect": {
+    "category": "audio",
+    "description": "Godot MCP tool for add audio bus effect (Category: audio)",
+    "parameters": {
+      "bus": {
+        "required": true,
+        "type": "string"
+      },
+      "effect_type": {
+        "required": true,
+        "type": "string"
+      },
+      "at_position": {
+        "required": false,
+        "type": "integer"
+      },
+      "params": {
+        "required": false,
+        "type": "any"
+      },
+      "room_size": {
+        "required": false,
+        "type": "any"
+      },
+      "damping": {
+        "required": false,
+        "type": "any"
+      },
+      "wet": {
+        "required": false,
+        "type": "any"
+      },
+      "dry": {
+        "required": false,
+        "type": "any"
+      },
+      "spread": {
+        "required": false,
+        "type": "any"
+      },
+      "voice_count": {
+        "required": false,
+        "type": "any"
+      },
+      "tap1_active": {
+        "required": false,
+        "type": "any"
+      },
+      "tap1_delay_ms": {
+        "required": false,
+        "type": "any"
+      },
+      "tap1_level_db": {
+        "required": false,
+        "type": "any"
+      },
+      "tap2_active": {
+        "required": false,
+        "type": "any"
+      },
+      "tap2_delay_ms": {
+        "required": false,
+        "type": "any"
+      },
+      "tap2_level_db": {
+        "required": false,
+        "type": "any"
+      },
+      "threshold": {
+        "required": false,
+        "type": "any"
+      },
+      "ratio": {
+        "required": false,
+        "type": "any"
+      },
+      "attack_us": {
+        "required": false,
+        "type": "any"
+      },
+      "release_ms": {
+        "required": false,
+        "type": "any"
+      },
+      "gain": {
+        "required": false,
+        "type": "any"
+      },
+      "mix": {
+        "required": false,
+        "type": "any"
+      },
+      "ceiling_db": {
+        "required": false,
+        "type": "any"
+      },
+      "threshold_db": {
+        "required": false,
+        "type": "any"
+      },
+      "soft_clip_db": {
+        "required": false,
+        "type": "any"
+      },
+      "soft_clip_ratio": {
+        "required": false,
+        "type": "any"
+      },
+      "range_min_hz": {
+        "required": false,
+        "type": "any"
+      },
+      "range_max_hz": {
+        "required": false,
+        "type": "any"
+      },
+      "rate_hz": {
+        "required": false,
+        "type": "any"
+      },
+      "feedback": {
+        "required": false,
+        "type": "any"
+      },
+      "depth": {
+        "required": false,
+        "type": "any"
+      },
+      "mode": {
+        "required": false,
+        "type": "any"
+      },
+      "pre_gain": {
+        "required": false,
+        "type": "any"
+      },
+      "post_gain": {
+        "required": false,
+        "type": "any"
+      },
+      "keep_hf_hz": {
+        "required": false,
+        "type": "any"
+      },
+      "drive": {
+        "required": false,
+        "type": "any"
+      },
+      "cutoff_hz": {
+        "required": false,
+        "type": "any"
+      },
+      "resonance": {
+        "required": false,
+        "type": "any"
+      },
+      "volume_db": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "add_audio_player": {
+    "category": "audio",
+    "description": "Godot MCP tool for add audio player (Category: audio)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "name": {
+        "required": true,
+        "type": "string"
+      },
+      "type": {
+        "required": false,
+        "type": "string"
+      },
+      "stream": {
+        "required": false,
+        "type": "string"
+      },
+      "bus": {
+        "required": false,
+        "type": "string"
+      },
+      "attenuation_model": {
+        "required": false,
+        "type": "integer"
+      },
+      "volume_db": {
+        "required": false,
+        "type": "number"
+      },
+      "max_distance": {
+        "required": false,
+        "type": "number"
+      },
+      "attenuation": {
+        "required": false,
+        "type": "number"
+      },
+      "unit_size": {
+        "required": false,
+        "type": "number"
+      },
+      "autoplay": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "get_audio_info": {
+    "category": "audio",
+    "description": "Godot MCP tool for get audio info (Category: audio)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "find_nodes_by_type": {
+    "category": "batch",
+    "description": "Godot MCP tool for find nodes by type (Category: batch)",
+    "parameters": {
+      "type": {
+        "required": true,
+        "type": "string"
+      },
+      "recursive": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "find_signal_connections": {
+    "category": "batch",
+    "description": "Godot MCP tool for find signal connections (Category: batch)",
+    "parameters": {
+      "signal_name": {
+        "required": false,
+        "type": "string"
+      },
+      "node_path": {
+        "required": false,
+        "type": "string"
+      }
+    }
+  },
+  "batch_set_property": {
+    "category": "batch",
+    "description": "Godot MCP tool for batch set property (Category: batch)",
+    "parameters": {
+      "type": {
+        "required": true,
+        "type": "string"
+      },
+      "property": {
+        "required": true,
+        "type": "string"
+      },
+      "value": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "batch_add_nodes": {
+    "category": "batch",
+    "description": "Godot MCP tool for batch add nodes (Category: batch)",
+    "parameters": {
+      "nodes": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "find_node_references": {
+    "category": "batch",
+    "description": "Godot MCP tool for find node references (Category: batch)",
+    "parameters": {
+      "pattern": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "get_scene_dependencies": {
+    "category": "batch",
+    "description": "Godot MCP tool for get scene dependencies (Category: batch)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "cross_scene_set_property": {
+    "category": "batch",
+    "description": "Godot MCP tool for cross scene set property (Category: batch)",
+    "parameters": {
+      "type": {
+        "required": true,
+        "type": "string"
+      },
+      "property": {
+        "required": true,
+        "type": "string"
+      },
+      "path_filter": {
+        "required": false,
+        "type": "string"
+      },
+      "exclude_addons": {
+        "required": false,
+        "type": "boolean"
+      },
+      "force": {
+        "required": false,
+        "type": "boolean"
+      },
+      "dry_run": {
+        "required": false,
+        "type": "boolean"
+      },
+      "value": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "get_editor_errors": {
+    "category": "editor",
+    "description": "Godot MCP tool for get editor errors (Category: editor)",
+    "parameters": {
+      "max_lines": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  },
+  "get_output_log": {
+    "category": "editor",
+    "description": "Godot MCP tool for get output log (Category: editor)",
+    "parameters": {
+      "filter": {
+        "required": false,
+        "type": "string"
+      },
+      "max_lines": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  },
+  "get_editor_screenshot": {
+    "category": "editor",
+    "description": "Godot MCP tool for get editor screenshot (Category: editor)",
+    "parameters": {
+      "save_path": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "get_game_screenshot": {
+    "category": "editor",
+    "description": "Godot MCP tool for get game screenshot (Category: editor)",
+    "parameters": {
+      "save_path": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "execute_editor_script": {
+    "category": "editor",
+    "description": "Godot MCP tool for execute editor script (Category: editor)",
+    "parameters": {
+      "code": {
+        "required": true,
+        "type": "string"
+      },
+      "allow_unsafe_editor_io": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "clear_output": {
+    "category": "editor",
+    "description": "Godot MCP tool for clear output (Category: editor)",
+    "parameters": {}
+  },
+  "reload_plugin": {
+    "category": "editor",
+    "description": "Godot MCP tool for reload plugin (Category: editor)",
+    "parameters": {}
+  },
+  "reload_project": {
+    "category": "editor",
+    "description": "Godot MCP tool for reload project (Category: editor)",
+    "parameters": {}
+  },
+  "get_signals": {
+    "category": "editor",
+    "description": "Godot MCP tool for get signals (Category: editor)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "compare_screenshots": {
+    "category": "editor",
+    "description": "Godot MCP tool for compare screenshots (Category: editor)",
+    "parameters": {
+      "image_a": {
+        "required": true,
+        "type": "string"
+      },
+      "image_b": {
+        "required": true,
+        "type": "string"
+      },
+      "threshold": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  },
+  "set_auto_dismiss": {
+    "category": "editor",
+    "description": "Godot MCP tool for set auto dismiss (Category: editor)",
+    "parameters": {
+      "enabled": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "get_editor_camera": {
+    "category": "editor",
+    "description": "Godot MCP tool for get editor camera (Category: editor)",
+    "parameters": {}
+  },
+  "set_editor_camera": {
+    "category": "editor",
+    "description": "Godot MCP tool for set editor camera (Category: editor)",
+    "parameters": {
+      "fov": {
+        "required": false,
+        "type": "number"
+      },
+      "position": {
+        "required": false,
+        "type": "any"
+      },
+      "rotation_degrees": {
+        "required": false,
+        "type": "any"
+      },
+      "look_at": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "list_export_presets": {
+    "category": "export",
+    "description": "Godot MCP tool for list export presets (Category: export)",
+    "parameters": {}
+  },
+  "export_project": {
+    "category": "export",
+    "description": "Godot MCP tool for export project (Category: export)",
+    "parameters": {
+      "preset_name": {
+        "required": false,
+        "type": "string"
+      },
+      "preset_index": {
+        "required": false,
+        "type": "integer"
+      },
+      "debug": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "get_export_info": {
+    "category": "export",
+    "description": "Godot MCP tool for get export info (Category: export)",
+    "parameters": {}
+  },
+  "run_headless_scene": {
+    "category": "headless",
+    "description": "Godot MCP tool for run headless scene (Category: headless)",
+    "parameters": {
+      "scene_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "run_headless_script": {
+    "category": "headless",
+    "description": "Godot MCP tool for run headless script (Category: headless)",
+    "parameters": {
+      "script_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "get_godot_executable": {
+    "category": "headless",
+    "description": "Godot MCP tool for get godot executable (Category: headless)",
+    "parameters": {}
+  },
+  "simulate_key": {
+    "category": "input",
+    "description": "Godot MCP tool for simulate key (Category: input)",
+    "parameters": {
+      "keycode": {
+        "required": true,
+        "type": "string"
+      },
+      "pressed": {
+        "required": false,
+        "type": "boolean"
+      },
+      "shift": {
+        "required": false,
+        "type": "boolean"
+      },
+      "ctrl": {
+        "required": false,
+        "type": "boolean"
+      },
+      "alt": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "simulate_mouse_click": {
+    "category": "input",
+    "description": "Godot MCP tool for simulate mouse click (Category: input)",
+    "parameters": {
+      "button": {
+        "required": false,
+        "type": "integer"
+      },
+      "x": {
+        "required": false,
+        "type": "number"
+      },
+      "y": {
+        "required": false,
+        "type": "number"
+      },
+      "pressed": {
+        "required": false,
+        "type": "boolean"
+      },
+      "double_click": {
+        "required": false,
+        "type": "boolean"
+      },
+      "auto_release": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "simulate_mouse_move": {
+    "category": "input",
+    "description": "Godot MCP tool for simulate mouse move (Category: input)",
+    "parameters": {
+      "button_mask": {
+        "required": false,
+        "type": "integer"
+      },
+      "x": {
+        "required": false,
+        "type": "number"
+      },
+      "y": {
+        "required": false,
+        "type": "number"
+      },
+      "relative_x": {
+        "required": false,
+        "type": "number"
+      },
+      "relative_y": {
+        "required": false,
+        "type": "number"
+      },
+      "unhandled": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "simulate_action": {
+    "category": "input",
+    "description": "Godot MCP tool for simulate action (Category: input)",
+    "parameters": {
+      "action": {
+        "required": true,
+        "type": "string"
+      },
+      "strength": {
+        "required": false,
+        "type": "number"
+      },
+      "pressed": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "simulate_sequence": {
+    "category": "input",
+    "description": "Godot MCP tool for simulate sequence (Category: input)",
+    "parameters": {
+      "frame_delay": {
+        "required": false,
+        "type": "integer"
+      },
+      "events": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "get_input_actions": {
+    "category": "input_map",
+    "description": "Godot MCP tool for get input actions (Category: input_map)",
+    "parameters": {
+      "filter": {
+        "required": false,
+        "type": "string"
+      },
+      "include_builtin": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "set_input_action": {
+    "category": "input_map",
+    "description": "Godot MCP tool for set input action (Category: input_map)",
+    "parameters": {
+      "action": {
+        "required": true,
+        "type": "string"
+      },
+      "deadzone": {
+        "required": false,
+        "type": "number"
+      },
+      "events": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "setup_navigation_region": {
+    "category": "navigation",
+    "description": "Godot MCP tool for setup navigation region (Category: navigation)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "mode": {
+        "required": false,
+        "type": "string"
+      },
+      "name": {
+        "required": false,
+        "type": "string"
+      },
+      "navigation_layers": {
+        "required": false,
+        "type": "integer"
+      },
+      "agent_radius": {
+        "required": false,
+        "type": "number"
+      },
+      "agent_height": {
+        "required": false,
+        "type": "number"
+      },
+      "agent_max_climb": {
+        "required": false,
+        "type": "number"
+      },
+      "agent_max_slope": {
+        "required": false,
+        "type": "number"
+      },
+      "cell_size": {
+        "required": false,
+        "type": "number"
+      },
+      "cell_height": {
+        "required": false,
+        "type": "number"
+      },
+      "source_geometry_mode": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "bake_navigation_mesh": {
+    "category": "navigation",
+    "description": "Godot MCP tool for bake navigation mesh (Category: navigation)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "outline": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "setup_navigation_agent": {
+    "category": "navigation",
+    "description": "Godot MCP tool for setup navigation agent (Category: navigation)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "mode": {
+        "required": false,
+        "type": "string"
+      },
+      "name": {
+        "required": false,
+        "type": "string"
+      },
+      "max_neighbors": {
+        "required": false,
+        "type": "integer"
+      },
+      "navigation_layers": {
+        "required": false,
+        "type": "integer"
+      },
+      "path_desired_distance": {
+        "required": false,
+        "type": "number"
+      },
+      "target_desired_distance": {
+        "required": false,
+        "type": "number"
+      },
+      "radius": {
+        "required": false,
+        "type": "number"
+      },
+      "neighbor_distance": {
+        "required": false,
+        "type": "number"
+      },
+      "max_speed": {
+        "required": false,
+        "type": "number"
+      },
+      "avoidance_enabled": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "set_navigation_layers": {
+    "category": "navigation",
+    "description": "Godot MCP tool for set navigation layers (Category: navigation)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "layers": {
+        "required": false,
+        "type": "integer"
+      },
+      "layer_bits": {
+        "required": false,
+        "type": "any"
+      },
+      "layer_names": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "get_navigation_info": {
+    "category": "navigation",
+    "description": "Godot MCP tool for get navigation info (Category: navigation)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "add_node": {
+    "category": "node",
+    "description": "Godot MCP tool for add node (Category: node)",
+    "parameters": {
+      "type": {
+        "required": true,
+        "type": "string"
+      },
+      "parent_path": {
+        "required": false,
+        "type": "string"
+      },
+      "name": {
+        "required": false,
+        "type": "string"
+      },
+      "properties": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "delete_node": {
+    "category": "node",
+    "description": "Godot MCP tool for delete node (Category: node)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "duplicate_node": {
+    "category": "node",
+    "description": "Godot MCP tool for duplicate node (Category: node)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "name": {
+        "required": false,
+        "type": "string"
+      }
+    }
+  },
+  "move_node": {
+    "category": "node",
+    "description": "Godot MCP tool for move node (Category: node)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "new_parent_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "update_property": {
+    "category": "node",
+    "description": "Godot MCP tool for update property (Category: node)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "property": {
+        "required": true,
+        "type": "string"
+      },
+      "value": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "get_node_properties": {
+    "category": "node",
+    "description": "Godot MCP tool for get node properties (Category: node)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "category": {
+        "required": false,
+        "type": "string"
+      }
+    }
+  },
+  "add_resource": {
+    "category": "node",
+    "description": "Godot MCP tool for add resource (Category: node)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "property": {
+        "required": true,
+        "type": "string"
+      },
+      "resource_type": {
+        "required": true,
+        "type": "string"
+      },
+      "resource_properties": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "set_anchor_preset": {
+    "category": "node",
+    "description": "Godot MCP tool for set anchor preset (Category: node)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "preset": {
+        "required": true,
+        "type": "string"
+      },
+      "keep_offsets": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "rename_node": {
+    "category": "node",
+    "description": "Godot MCP tool for rename node (Category: node)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "new_name": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "connect_signal": {
+    "category": "node",
+    "description": "Godot MCP tool for connect signal (Category: node)",
+    "parameters": {
+      "source_path": {
+        "required": true,
+        "type": "string"
+      },
+      "signal_name": {
+        "required": true,
+        "type": "string"
+      },
+      "target_path": {
+        "required": true,
+        "type": "string"
+      },
+      "method_name": {
+        "required": true,
+        "type": "string"
+      },
+      "deferred": {
+        "required": false,
+        "type": "boolean"
+      },
+      "one_shot": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "disconnect_signal": {
+    "category": "node",
+    "description": "Godot MCP tool for disconnect signal (Category: node)",
+    "parameters": {
+      "source_path": {
+        "required": true,
+        "type": "string"
+      },
+      "signal_name": {
+        "required": true,
+        "type": "string"
+      },
+      "target_path": {
+        "required": true,
+        "type": "string"
+      },
+      "method_name": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "get_node_groups": {
+    "category": "node",
+    "description": "Godot MCP tool for get node groups (Category: node)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "set_node_groups": {
+    "category": "node",
+    "description": "Godot MCP tool for set node groups (Category: node)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "groups": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "find_nodes_in_group": {
+    "category": "node",
+    "description": "Godot MCP tool for find nodes in group (Category: node)",
+    "parameters": {
+      "group": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "get_editor_selection": {
+    "category": "node",
+    "description": "Godot MCP tool for get editor selection (Category: node)",
+    "parameters": {
+      "top_only": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "select_nodes": {
+    "category": "node",
+    "description": "Godot MCP tool for select nodes (Category: node)",
+    "parameters": {
+      "mode": {
+        "required": false,
+        "type": "string"
+      },
+      "for_property": {
+        "required": false,
+        "type": "string"
+      },
+      "inspect": {
+        "required": false,
+        "type": "boolean"
+      },
+      "focus": {
+        "required": false,
+        "type": "boolean"
+      },
+      "inspector_only": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "clear_editor_selection": {
+    "category": "node",
+    "description": "Godot MCP tool for clear editor selection (Category: node)",
+    "parameters": {}
+  },
+  "create_particles": {
+    "category": "particle",
+    "description": "Godot MCP tool for create particles (Category: particle)",
+    "parameters": {
+      "parent_path": {
+        "required": true,
+        "type": "string"
+      },
+      "name": {
+        "required": false,
+        "type": "string"
+      },
+      "amount": {
+        "required": false,
+        "type": "integer"
+      },
+      "lifetime": {
+        "required": false,
+        "type": "number"
+      },
+      "explosiveness": {
+        "required": false,
+        "type": "number"
+      },
+      "randomness": {
+        "required": false,
+        "type": "number"
+      },
+      "is_3d": {
+        "required": false,
+        "type": "boolean"
+      },
+      "one_shot": {
+        "required": false,
+        "type": "boolean"
+      },
+      "emitting": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "set_particle_material": {
+    "category": "particle",
+    "description": "Godot MCP tool for set particle material (Category: particle)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "spread": {
+        "required": false,
+        "type": "number"
+      },
+      "initial_velocity_min": {
+        "required": false,
+        "type": "number"
+      },
+      "initial_velocity_max": {
+        "required": false,
+        "type": "number"
+      },
+      "scale_min": {
+        "required": false,
+        "type": "number"
+      },
+      "scale_max": {
+        "required": false,
+        "type": "number"
+      },
+      "emission_sphere_radius": {
+        "required": false,
+        "type": "number"
+      },
+      "emission_ring_radius": {
+        "required": false,
+        "type": "number"
+      },
+      "emission_ring_inner_radius": {
+        "required": false,
+        "type": "number"
+      },
+      "emission_ring_height": {
+        "required": false,
+        "type": "number"
+      },
+      "angular_velocity_min": {
+        "required": false,
+        "type": "number"
+      },
+      "angular_velocity_max": {
+        "required": false,
+        "type": "number"
+      },
+      "orbit_velocity_min": {
+        "required": false,
+        "type": "number"
+      },
+      "orbit_velocity_max": {
+        "required": false,
+        "type": "number"
+      },
+      "damping_min": {
+        "required": false,
+        "type": "number"
+      },
+      "damping_max": {
+        "required": false,
+        "type": "number"
+      },
+      "attractor_interaction_enabled": {
+        "required": false,
+        "type": "boolean"
+      },
+      "direction": {
+        "required": false,
+        "type": "any"
+      },
+      "gravity": {
+        "required": false,
+        "type": "any"
+      },
+      "color": {
+        "required": false,
+        "type": "any"
+      },
+      "emission_shape": {
+        "required": false,
+        "type": "any"
+      },
+      "emission_box_extents": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "set_particle_color_gradient": {
+    "category": "particle",
+    "description": "Godot MCP tool for set particle color gradient (Category: particle)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "stops": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "apply_particle_preset": {
+    "category": "particle",
+    "description": "Godot MCP tool for apply particle preset (Category: particle)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "preset": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "get_particle_info": {
+    "category": "particle",
+    "description": "Godot MCP tool for get particle info (Category: particle)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "setup_collision": {
+    "category": "physics",
+    "description": "Godot MCP tool for setup collision (Category: physics)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "shape": {
+        "required": true,
+        "type": "string"
+      },
+      "dimension": {
+        "required": false,
+        "type": "string"
+      },
+      "width": {
+        "required": false,
+        "type": "number"
+      },
+      "height": {
+        "required": false,
+        "type": "number"
+      },
+      "radius": {
+        "required": false,
+        "type": "number"
+      },
+      "ax": {
+        "required": false,
+        "type": "number"
+      },
+      "ay": {
+        "required": false,
+        "type": "number"
+      },
+      "bx": {
+        "required": false,
+        "type": "number"
+      },
+      "by": {
+        "required": false,
+        "type": "number"
+      },
+      "depth": {
+        "required": false,
+        "type": "number"
+      },
+      "disabled": {
+        "required": false,
+        "type": "boolean"
+      },
+      "one_way_collision": {
+        "required": false,
+        "type": "boolean"
+      },
+      "points": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "set_physics_layers": {
+    "category": "physics",
+    "description": "Godot MCP tool for set physics layers (Category: physics)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "collision_layer": {
+        "required": false,
+        "type": "any"
+      },
+      "collision_mask": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "get_physics_layers": {
+    "category": "physics",
+    "description": "Godot MCP tool for get physics layers (Category: physics)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "add_raycast": {
+    "category": "physics",
+    "description": "Godot MCP tool for add raycast (Category: physics)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "dimension": {
+        "required": false,
+        "type": "string"
+      },
+      "name": {
+        "required": false,
+        "type": "string"
+      },
+      "collision_mask": {
+        "required": false,
+        "type": "integer"
+      },
+      "target_x": {
+        "required": false,
+        "type": "number"
+      },
+      "target_y": {
+        "required": false,
+        "type": "number"
+      },
+      "target_z": {
+        "required": false,
+        "type": "number"
+      },
+      "enabled": {
+        "required": false,
+        "type": "boolean"
+      },
+      "collide_with_areas": {
+        "required": false,
+        "type": "boolean"
+      },
+      "collide_with_bodies": {
+        "required": false,
+        "type": "boolean"
+      },
+      "hit_from_inside": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "setup_physics_body": {
+    "category": "physics",
+    "description": "Godot MCP tool for setup physics body (Category: physics)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "motion_mode": {
+        "required": false,
+        "type": "integer"
+      },
+      "max_slides": {
+        "required": false,
+        "type": "integer"
+      },
+      "freeze_mode": {
+        "required": false,
+        "type": "integer"
+      },
+      "continuous_cd": {
+        "required": false,
+        "type": "integer"
+      },
+      "max_contacts_reported": {
+        "required": false,
+        "type": "integer"
+      },
+      "floor_max_angle": {
+        "required": false,
+        "type": "number"
+      },
+      "floor_snap_length": {
+        "required": false,
+        "type": "number"
+      },
+      "wall_min_slide_angle": {
+        "required": false,
+        "type": "number"
+      },
+      "mass": {
+        "required": false,
+        "type": "number"
+      },
+      "gravity_scale": {
+        "required": false,
+        "type": "number"
+      },
+      "linear_damp": {
+        "required": false,
+        "type": "number"
+      },
+      "angular_damp": {
+        "required": false,
+        "type": "number"
+      },
+      "floor_stop_on_slope": {
+        "required": false,
+        "type": "boolean"
+      },
+      "slide_on_ceiling": {
+        "required": false,
+        "type": "boolean"
+      },
+      "freeze": {
+        "required": false,
+        "type": "boolean"
+      },
+      "contact_monitor": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "get_collision_info": {
+    "category": "physics",
+    "description": "Godot MCP tool for get collision info (Category: physics)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "include_children": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "get_performance_monitors": {
+    "category": "profiling",
+    "description": "Godot MCP tool for get performance monitors (Category: profiling)",
+    "parameters": {
+      "category": {
+        "required": false,
+        "type": "string"
+      }
+    }
+  },
+  "get_editor_performance": {
+    "category": "profiling",
+    "description": "Godot MCP tool for get editor performance (Category: profiling)",
+    "parameters": {}
+  },
+  "get_project_info": {
+    "category": "project",
+    "description": "Godot MCP tool for get project info (Category: project)",
+    "parameters": {}
+  },
+  "get_filesystem_tree": {
+    "category": "project",
+    "description": "Godot MCP tool for get filesystem tree (Category: project)",
+    "parameters": {
+      "path": {
+        "required": false,
+        "type": "string"
+      },
+      "filter": {
+        "required": false,
+        "type": "string"
+      },
+      "max_depth": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  },
+  "search_files": {
+    "category": "project",
+    "description": "Godot MCP tool for search files (Category: project)",
+    "parameters": {
+      "query": {
+        "required": true,
+        "type": "string"
+      },
+      "path": {
+        "required": false,
+        "type": "string"
+      },
+      "file_type": {
+        "required": false,
+        "type": "string"
+      },
+      "max_results": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  },
+  "search_in_files": {
+    "category": "project",
+    "description": "Godot MCP tool for search in files (Category: project)",
+    "parameters": {
+      "query": {
+        "required": true,
+        "type": "string"
+      },
+      "path": {
+        "required": false,
+        "type": "string"
+      },
+      "file_type": {
+        "required": false,
+        "type": "string"
+      },
+      "max_results": {
+        "required": false,
+        "type": "integer"
+      },
+      "regex": {
+        "required": false,
+        "type": "boolean"
+      },
+      "include_addons": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "get_project_settings": {
+    "category": "project",
+    "description": "Godot MCP tool for get project settings (Category: project)",
+    "parameters": {
+      "section": {
+        "required": false,
+        "type": "string"
+      },
+      "key": {
+        "required": false,
+        "type": "string"
+      }
+    }
+  },
+  "set_project_setting": {
+    "category": "project",
+    "description": "Godot MCP tool for set project setting (Category: project)",
+    "parameters": {
+      "key": {
+        "required": true,
+        "type": "string"
+      },
+      "type": {
+        "required": false,
+        "type": "string"
+      },
+      "value": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "uid_to_project_path": {
+    "category": "project",
+    "description": "Godot MCP tool for uid to project path (Category: project)",
+    "parameters": {
+      "uid": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "project_path_to_uid": {
+    "category": "project",
+    "description": "Godot MCP tool for project path to uid (Category: project)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "add_autoload": {
+    "category": "project",
+    "description": "Godot MCP tool for add autoload (Category: project)",
+    "parameters": {
+      "name": {
+        "required": true,
+        "type": "string"
+      },
+      "path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "remove_autoload": {
+    "category": "project",
+    "description": "Godot MCP tool for remove autoload (Category: project)",
+    "parameters": {
+      "name": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "read_resource": {
+    "category": "resource",
+    "description": "Godot MCP tool for read resource (Category: resource)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      },
+      "force": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "edit_resource": {
+    "category": "resource",
+    "description": "Godot MCP tool for edit resource (Category: resource)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      },
+      "properties": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "create_resource": {
+    "category": "resource",
+    "description": "Godot MCP tool for create resource (Category: resource)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      },
+      "type": {
+        "required": true,
+        "type": "string"
+      },
+      "overwrite": {
+        "required": false,
+        "type": "boolean"
+      },
+      "properties": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "get_resource_preview": {
+    "category": "resource",
+    "description": "Godot MCP tool for get resource preview (Category: resource)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      },
+      "max_size": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  },
+  "get_game_scene_tree": {
+    "category": "runtime",
+    "description": "Godot MCP tool for get game scene tree (Category: runtime)",
+    "parameters": {
+      "script_filter": {
+        "required": false,
+        "type": "string"
+      },
+      "type_filter": {
+        "required": false,
+        "type": "string"
+      },
+      "max_depth": {
+        "required": false,
+        "type": "integer"
+      },
+      "named_only": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "get_game_node_properties": {
+    "category": "runtime",
+    "description": "Godot MCP tool for get game node properties (Category: runtime)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "properties": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "set_game_node_property": {
+    "category": "runtime",
+    "description": "Godot MCP tool for set game node property (Category: runtime)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "property": {
+        "required": true,
+        "type": "string"
+      },
+      "value": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "capture_frames": {
+    "category": "runtime",
+    "description": "Godot MCP tool for capture frames (Category: runtime)",
+    "parameters": {
+      "count": {
+        "required": false,
+        "type": "integer"
+      },
+      "frame_interval": {
+        "required": false,
+        "type": "integer"
+      },
+      "half_resolution": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "monitor_properties": {
+    "category": "runtime",
+    "description": "Godot MCP tool for monitor properties (Category: runtime)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "frame_count": {
+        "required": false,
+        "type": "integer"
+      },
+      "frame_interval": {
+        "required": false,
+        "type": "integer"
+      },
+      "properties": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "execute_game_script": {
+    "category": "runtime",
+    "description": "Godot MCP tool for execute game script (Category: runtime)",
+    "parameters": {
+      "code": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "start_recording": {
+    "category": "runtime",
+    "description": "Godot MCP tool for start recording (Category: runtime)",
+    "parameters": {}
+  },
+  "stop_recording": {
+    "category": "runtime",
+    "description": "Godot MCP tool for stop recording (Category: runtime)",
+    "parameters": {}
+  },
+  "replay_recording": {
+    "category": "runtime",
+    "description": "Godot MCP tool for replay recording (Category: runtime)",
+    "parameters": {
+      "events": {
+        "required": true,
+        "type": "string"
+      },
+      "speed": {
+        "required": false,
+        "type": "number"
+      }
+    }
+  },
+  "find_nodes_by_script": {
+    "category": "runtime",
+    "description": "Godot MCP tool for find nodes by script (Category: runtime)",
+    "parameters": {
+      "script": {
+        "required": true,
+        "type": "string"
+      },
+      "properties": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "get_autoload": {
+    "category": "runtime",
+    "description": "Godot MCP tool for get autoload (Category: runtime)",
+    "parameters": {
+      "name": {
+        "required": true,
+        "type": "string"
+      },
+      "properties": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "batch_get_properties": {
+    "category": "runtime",
+    "description": "Godot MCP tool for batch get properties (Category: runtime)",
+    "parameters": {
+      "nodes": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "find_ui_elements": {
+    "category": "runtime",
+    "description": "Godot MCP tool for find ui elements (Category: runtime)",
+    "parameters": {
+      "type_filter": {
+        "required": false,
+        "type": "string"
+      }
+    }
+  },
+  "click_button_by_text": {
+    "category": "runtime",
+    "description": "Godot MCP tool for click button by text (Category: runtime)",
+    "parameters": {
+      "text": {
+        "required": true,
+        "type": "string"
+      },
+      "partial": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "wait_for_node": {
+    "category": "runtime",
+    "description": "Godot MCP tool for wait for node (Category: runtime)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "poll_frames": {
+        "required": false,
+        "type": "integer"
+      },
+      "timeout": {
+        "required": false,
+        "type": "number"
+      }
+    }
+  },
+  "find_nearby_nodes": {
+    "category": "runtime",
+    "description": "Godot MCP tool for find nearby nodes (Category: runtime)",
+    "parameters": {
+      "type_filter": {
+        "required": false,
+        "type": "string"
+      },
+      "group_filter": {
+        "required": false,
+        "type": "string"
+      },
+      "max_results": {
+        "required": false,
+        "type": "integer"
+      },
+      "radius": {
+        "required": false,
+        "type": "number"
+      },
+      "position": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "navigate_to": {
+    "category": "runtime",
+    "description": "Godot MCP tool for navigate to (Category: runtime)",
+    "parameters": {
+      "player_path": {
+        "required": false,
+        "type": "string"
+      },
+      "camera_path": {
+        "required": false,
+        "type": "string"
+      },
+      "move_speed": {
+        "required": false,
+        "type": "number"
+      },
+      "target": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "move_to": {
+    "category": "runtime",
+    "description": "Godot MCP tool for move to (Category: runtime)",
+    "parameters": {
+      "player_path": {
+        "required": false,
+        "type": "string"
+      },
+      "camera_path": {
+        "required": false,
+        "type": "string"
+      },
+      "arrival_radius": {
+        "required": false,
+        "type": "number"
+      },
+      "timeout": {
+        "required": false,
+        "type": "number"
+      },
+      "run": {
+        "required": false,
+        "type": "boolean"
+      },
+      "look_at_target": {
+        "required": false,
+        "type": "boolean"
+      },
+      "target": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "watch_signals": {
+    "category": "runtime",
+    "description": "Godot MCP tool for watch signals (Category: runtime)",
+    "parameters": {
+      "duration_ms": {
+        "required": false,
+        "type": "integer"
+      },
+      "node_paths": {
+        "required": false,
+        "type": "any"
+      },
+      "signal_filter": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "add_mesh_instance": {
+    "category": "scene_3d",
+    "description": "Godot MCP tool for add mesh instance (Category: scene_3d)",
+    "parameters": {
+      "parent_path": {
+        "required": false,
+        "type": "string"
+      },
+      "name": {
+        "required": false,
+        "type": "string"
+      },
+      "mesh_type": {
+        "required": false,
+        "type": "string"
+      },
+      "mesh_file": {
+        "required": false,
+        "type": "string"
+      },
+      "mesh_properties": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "setup_lighting": {
+    "category": "scene_3d",
+    "description": "Godot MCP tool for setup lighting (Category: scene_3d)",
+    "parameters": {
+      "parent_path": {
+        "required": false,
+        "type": "string"
+      },
+      "light_type": {
+        "required": false,
+        "type": "string"
+      },
+      "preset": {
+        "required": false,
+        "type": "string"
+      },
+      "name": {
+        "required": false,
+        "type": "string"
+      },
+      "energy": {
+        "required": false,
+        "type": "number"
+      },
+      "range": {
+        "required": false,
+        "type": "number"
+      },
+      "attenuation": {
+        "required": false,
+        "type": "number"
+      },
+      "spot_angle": {
+        "required": false,
+        "type": "number"
+      },
+      "spot_angle_attenuation": {
+        "required": false,
+        "type": "number"
+      },
+      "shadows": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "set_material_3d": {
+    "category": "scene_3d",
+    "description": "Godot MCP tool for set material 3d (Category: scene_3d)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "surface_index": {
+        "required": false,
+        "type": "integer"
+      },
+      "metallic": {
+        "required": false,
+        "type": "number"
+      },
+      "roughness": {
+        "required": false,
+        "type": "number"
+      },
+      "emission_energy": {
+        "required": false,
+        "type": "number"
+      },
+      "albedo_texture": {
+        "required": false,
+        "type": "any"
+      },
+      "metallic_texture": {
+        "required": false,
+        "type": "any"
+      },
+      "roughness_texture": {
+        "required": false,
+        "type": "any"
+      },
+      "normal_texture": {
+        "required": false,
+        "type": "any"
+      },
+      "emission_texture": {
+        "required": false,
+        "type": "any"
+      },
+      "transparency": {
+        "required": false,
+        "type": "any"
+      },
+      "cull_mode": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "setup_environment": {
+    "category": "scene_3d",
+    "description": "Godot MCP tool for setup environment (Category: scene_3d)",
+    "parameters": {
+      "parent_path": {
+        "required": false,
+        "type": "string"
+      },
+      "name": {
+        "required": false,
+        "type": "string"
+      },
+      "node_path": {
+        "required": false,
+        "type": "string"
+      },
+      "background_mode": {
+        "required": false,
+        "type": "string"
+      },
+      "ssr_max_steps": {
+        "required": false,
+        "type": "integer"
+      },
+      "ambient_light_energy": {
+        "required": false,
+        "type": "number"
+      },
+      "tonemap_exposure": {
+        "required": false,
+        "type": "number"
+      },
+      "tonemap_white": {
+        "required": false,
+        "type": "number"
+      },
+      "fog_density": {
+        "required": false,
+        "type": "number"
+      },
+      "fog_light_energy": {
+        "required": false,
+        "type": "number"
+      },
+      "glow_intensity": {
+        "required": false,
+        "type": "number"
+      },
+      "glow_strength": {
+        "required": false,
+        "type": "number"
+      },
+      "glow_bloom": {
+        "required": false,
+        "type": "number"
+      },
+      "ssao_radius": {
+        "required": false,
+        "type": "number"
+      },
+      "ssao_intensity": {
+        "required": false,
+        "type": "number"
+      },
+      "ssr_fade_in": {
+        "required": false,
+        "type": "number"
+      },
+      "ssr_fade_out": {
+        "required": false,
+        "type": "number"
+      },
+      "fog_enabled": {
+        "required": false,
+        "type": "boolean"
+      },
+      "glow_enabled": {
+        "required": false,
+        "type": "boolean"
+      },
+      "ssao_enabled": {
+        "required": false,
+        "type": "boolean"
+      },
+      "ssr_enabled": {
+        "required": false,
+        "type": "boolean"
+      },
+      "sdfgi_enabled": {
+        "required": false,
+        "type": "boolean"
+      },
+      "sky": {
+        "required": false,
+        "type": "any"
+      },
+      "ambient_light_source": {
+        "required": false,
+        "type": "any"
+      },
+      "tonemap_mode": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "setup_camera_3d": {
+    "category": "scene_3d",
+    "description": "Godot MCP tool for setup camera 3d (Category: scene_3d)",
+    "parameters": {
+      "parent_path": {
+        "required": false,
+        "type": "string"
+      },
+      "node_path": {
+        "required": false,
+        "type": "string"
+      },
+      "name": {
+        "required": false,
+        "type": "string"
+      },
+      "projection": {
+        "required": false,
+        "type": "string"
+      },
+      "cull_mask": {
+        "required": false,
+        "type": "integer"
+      },
+      "fov": {
+        "required": false,
+        "type": "number"
+      },
+      "size": {
+        "required": false,
+        "type": "number"
+      },
+      "near": {
+        "required": false,
+        "type": "number"
+      },
+      "far": {
+        "required": false,
+        "type": "number"
+      },
+      "current": {
+        "required": false,
+        "type": "boolean"
+      },
+      "environment_path": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "add_gridmap": {
+    "category": "scene_3d",
+    "description": "Godot MCP tool for add gridmap (Category: scene_3d)",
+    "parameters": {
+      "parent_path": {
+        "required": false,
+        "type": "string"
+      },
+      "name": {
+        "required": false,
+        "type": "string"
+      },
+      "node_path": {
+        "required": false,
+        "type": "string"
+      },
+      "cells": {
+        "required": false,
+        "type": "any"
+      },
+      "mesh_library_path": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "get_scene_tree": {
+    "category": "scene",
+    "description": "Godot MCP tool for get scene tree (Category: scene)",
+    "parameters": {
+      "max_depth": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  },
+  "get_scene_file_content": {
+    "category": "scene",
+    "description": "Godot MCP tool for get scene file content (Category: scene)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "create_scene": {
+    "category": "scene",
+    "description": "Godot MCP tool for create scene (Category: scene)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      },
+      "root_type": {
+        "required": false,
+        "type": "string"
+      },
+      "root_name": {
+        "required": false,
+        "type": "string"
+      },
+      "force": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "open_scene": {
+    "category": "scene",
+    "description": "Godot MCP tool for open scene (Category: scene)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "delete_scene": {
+    "category": "scene",
+    "description": "Godot MCP tool for delete scene (Category: scene)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "add_scene_instance": {
+    "category": "scene",
+    "description": "Godot MCP tool for add scene instance (Category: scene)",
+    "parameters": {
+      "scene_path": {
+        "required": true,
+        "type": "string"
+      },
+      "parent_path": {
+        "required": false,
+        "type": "string"
+      },
+      "name": {
+        "required": false,
+        "type": "string"
+      }
+    }
+  },
+  "play_scene": {
+    "category": "scene",
+    "description": "Godot MCP tool for play scene (Category: scene)",
+    "parameters": {
+      "mode": {
+        "required": false,
+        "type": "string"
+      }
+    }
+  },
+  "stop_scene": {
+    "category": "scene",
+    "description": "Godot MCP tool for stop scene (Category: scene)",
+    "parameters": {}
+  },
+  "save_scene": {
+    "category": "scene",
+    "description": "Godot MCP tool for save scene (Category: scene)",
+    "parameters": {
+      "path": {
+        "required": false,
+        "type": "string"
+      }
+    }
+  },
+  "get_scene_exports": {
+    "category": "scene",
+    "description": "Godot MCP tool for get scene exports (Category: scene)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "list_scripts": {
+    "category": "script",
+    "description": "Godot MCP tool for list scripts (Category: script)",
+    "parameters": {
+      "path": {
+        "required": false,
+        "type": "string"
+      },
+      "recursive": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "read_script": {
+    "category": "script",
+    "description": "Godot MCP tool for read script (Category: script)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "create_script": {
+    "category": "script",
+    "description": "Godot MCP tool for create script (Category: script)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      },
+      "content": {
+        "required": false,
+        "type": "string"
+      },
+      "extends": {
+        "required": false,
+        "type": "string"
+      },
+      "class_name": {
+        "required": false,
+        "type": "string"
+      },
+      "force": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "edit_script": {
+    "category": "script",
+    "description": "Godot MCP tool for edit script (Category: script)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      },
+      "start_line": {
+        "required": false,
+        "type": "integer"
+      },
+      "end_line": {
+        "required": false,
+        "type": "integer"
+      },
+      "insert_at_line": {
+        "required": false,
+        "type": "integer"
+      },
+      "force": {
+        "required": false,
+        "type": "boolean"
+      },
+      "replacements": {
+        "required": false,
+        "type": "any"
+      },
+      "content": {
+        "required": false,
+        "type": "any"
+      },
+      "text": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "attach_script": {
+    "category": "script",
+    "description": "Godot MCP tool for attach script (Category: script)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "script_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "get_open_scripts": {
+    "category": "script",
+    "description": "Godot MCP tool for get open scripts (Category: script)",
+    "parameters": {}
+  },
+  "validate_script": {
+    "category": "script",
+    "description": "Godot MCP tool for validate script (Category: script)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "create_shader": {
+    "category": "shader",
+    "description": "Godot MCP tool for create shader (Category: shader)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      },
+      "content": {
+        "required": false,
+        "type": "string"
+      },
+      "shader_type": {
+        "required": false,
+        "type": "string"
+      },
+      "force": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "read_shader": {
+    "category": "shader",
+    "description": "Godot MCP tool for read shader (Category: shader)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "edit_shader": {
+    "category": "shader",
+    "description": "Godot MCP tool for edit shader (Category: shader)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      },
+      "force": {
+        "required": false,
+        "type": "boolean"
+      },
+      "content": {
+        "required": false,
+        "type": "any"
+      },
+      "replacements": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "assign_shader_material": {
+    "category": "shader",
+    "description": "Godot MCP tool for assign shader material (Category: shader)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "shader_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "set_shader_param": {
+    "category": "shader",
+    "description": "Godot MCP tool for set shader param (Category: shader)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "param": {
+        "required": true,
+        "type": "string"
+      },
+      "value": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "get_shader_params": {
+    "category": "shader",
+    "description": "Godot MCP tool for get shader params (Category: shader)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "run_test_scenario": {
+    "category": "test",
+    "description": "Godot MCP tool for run test scenario (Category: test)",
+    "parameters": {
+      "scene_path": {
+        "required": false,
+        "type": "string"
+      },
+      "steps": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "assert_node_state": {
+    "category": "test",
+    "description": "Godot MCP tool for assert node state (Category: test)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "property": {
+        "required": true,
+        "type": "string"
+      },
+      "operator": {
+        "required": false,
+        "type": "string"
+      },
+      "expected": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "assert_screen_text": {
+    "category": "test",
+    "description": "Godot MCP tool for assert screen text (Category: test)",
+    "parameters": {
+      "text": {
+        "required": true,
+        "type": "string"
+      },
+      "partial": {
+        "required": false,
+        "type": "boolean"
+      },
+      "case_sensitive": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "run_stress_test": {
+    "category": "test",
+    "description": "Godot MCP tool for run stress test (Category: test)",
+    "parameters": {
+      "duration": {
+        "required": false,
+        "type": "number"
+      },
+      "actions": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "get_test_report": {
+    "category": "test",
+    "description": "Godot MCP tool for get test report (Category: test)",
+    "parameters": {
+      "clear": {
+        "required": false,
+        "type": "boolean"
+      }
+    }
+  },
+  "create_theme": {
+    "category": "theme",
+    "description": "Godot MCP tool for create theme (Category: theme)",
+    "parameters": {
+      "path": {
+        "required": true,
+        "type": "string"
+      },
+      "default_font_size": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  },
+  "set_theme_color": {
+    "category": "theme",
+    "description": "Godot MCP tool for set theme color (Category: theme)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "name": {
+        "required": true,
+        "type": "string"
+      },
+      "color": {
+        "required": true,
+        "type": "string"
+      },
+      "theme_type": {
+        "required": false,
+        "type": "string"
+      }
+    }
+  },
+  "set_theme_constant": {
+    "category": "theme",
+    "description": "Godot MCP tool for set theme constant (Category: theme)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "name": {
+        "required": true,
+        "type": "string"
+      },
+      "value": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  },
+  "set_theme_font_size": {
+    "category": "theme",
+    "description": "Godot MCP tool for set theme font size (Category: theme)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "name": {
+        "required": true,
+        "type": "string"
+      },
+      "size": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  },
+  "set_theme_stylebox": {
+    "category": "theme",
+    "description": "Godot MCP tool for set theme stylebox (Category: theme)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "name": {
+        "required": true,
+        "type": "string"
+      },
+      "bg_color": {
+        "required": false,
+        "type": "string"
+      },
+      "border_color": {
+        "required": false,
+        "type": "string"
+      },
+      "border_width": {
+        "required": false,
+        "type": "integer"
+      },
+      "corner_radius": {
+        "required": false,
+        "type": "integer"
+      },
+      "padding": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  },
+  "setup_control": {
+    "category": "theme",
+    "description": "Godot MCP tool for setup control (Category: theme)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "anchor_preset": {
+        "required": false,
+        "type": "string"
+      },
+      "min_size": {
+        "required": false,
+        "type": "string"
+      },
+      "size_flags_h": {
+        "required": false,
+        "type": "string"
+      },
+      "size_flags_v": {
+        "required": false,
+        "type": "string"
+      },
+      "grow_h": {
+        "required": false,
+        "type": "string"
+      },
+      "grow_v": {
+        "required": false,
+        "type": "string"
+      },
+      "separation": {
+        "required": false,
+        "type": "integer"
+      },
+      "margins": {
+        "required": false,
+        "type": "any"
+      }
+    }
+  },
+  "get_theme_info": {
+    "category": "theme",
+    "description": "Godot MCP tool for get theme info (Category: theme)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "tilemap_set_cell": {
+    "category": "tilemap",
+    "description": "Godot MCP tool for tilemap set cell (Category: tilemap)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "x": {
+        "required": false,
+        "type": "integer"
+      },
+      "y": {
+        "required": false,
+        "type": "integer"
+      },
+      "source_id": {
+        "required": false,
+        "type": "integer"
+      },
+      "atlas_x": {
+        "required": false,
+        "type": "integer"
+      },
+      "atlas_y": {
+        "required": false,
+        "type": "integer"
+      },
+      "alternative": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  },
+  "tilemap_fill_rect": {
+    "category": "tilemap",
+    "description": "Godot MCP tool for tilemap fill rect (Category: tilemap)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "x1": {
+        "required": false,
+        "type": "integer"
+      },
+      "y1": {
+        "required": false,
+        "type": "integer"
+      },
+      "x2": {
+        "required": false,
+        "type": "integer"
+      },
+      "y2": {
+        "required": false,
+        "type": "integer"
+      },
+      "source_id": {
+        "required": false,
+        "type": "integer"
+      },
+      "atlas_x": {
+        "required": false,
+        "type": "integer"
+      },
+      "atlas_y": {
+        "required": false,
+        "type": "integer"
+      },
+      "alternative": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  },
+  "tilemap_get_cell": {
+    "category": "tilemap",
+    "description": "Godot MCP tool for tilemap get cell (Category: tilemap)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "x": {
+        "required": false,
+        "type": "integer"
+      },
+      "y": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  },
+  "tilemap_clear": {
+    "category": "tilemap",
+    "description": "Godot MCP tool for tilemap clear (Category: tilemap)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "tilemap_get_info": {
+    "category": "tilemap",
+    "description": "Godot MCP tool for tilemap get info (Category: tilemap)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      }
+    }
+  },
+  "tilemap_get_used_cells": {
+    "category": "tilemap",
+    "description": "Godot MCP tool for tilemap get used cells (Category: tilemap)",
+    "parameters": {
+      "node_path": {
+        "required": true,
+        "type": "string"
+      },
+      "max_count": {
+        "required": false,
+        "type": "integer"
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="demoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a121e"/>
+      <stop offset="100%" stop-color="#050910"/>
+    </linearGradient>
+    <radialGradient id="targetGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Panel Background -->
+  <rect width="880" height="340" rx="12" fill="url(#demoBg)"/>
+  <rect width="878" height="338" x="1" y="1" rx="11" fill="none" stroke="#1b2a3f" stroke-width="2"/>
+
+  <!-- Presentation Arena Boundaries Guide -->
+  <rect x="50" y="40" width="780" height="260" rx="8" fill="#000000" stroke="#162234" stroke-width="1.5" stroke-dasharray="6,4"/>
+
+  <!-- Subdued Grid Elements -->
+  <line x1="440" y1="40" x2="440" y2="300" stroke="#141f2f" stroke-width="1"/>
+  <line x1="50" y1="170" x2="830" y2="170" stroke="#141f2f" stroke-width="1"/>
+
+  <!-- Central Fixation Crosshair -->
+  <path d="M 432 170 L 448 170 M 440 162 L 440 178" stroke="#3b526d" stroke-width="2"/>
+
+  <!-- Illustrative Target: Left (Level 1 Large Target) -->
+  <g transform="translate(220, 150)">
+    <circle r="44" fill="none" stroke="#00E5FF" stroke-width="3"/>
+    <circle r="28" fill="none" stroke="#00E5FF" stroke-width="1.5" stroke-dasharray="3,3"/>
+    <circle r="12" fill="#00E5FF"/>
+    <text x="0" y="65" fill="#88a0bf" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle">Large Target (Level 1)</text>
+  </g>
+
+  <!-- Illustrative Active Target: Right (Captured with Touch) -->
+  <g transform="translate(620, 160)">
+    <circle r="32" fill="none" stroke="#39FF88" stroke-width="3"/>
+    <circle r="18" fill="none" stroke="#39FF88" stroke-width="1.5"/>
+    <circle r="8" fill="#39FF88"/>
+
+    <!-- Touch Indicator Rings -->
+    <circle r="48" fill="none" stroke="#39FF88" stroke-width="1" stroke-opacity="0.6"/>
+    <circle r="56" fill="none" stroke="#39FF88" stroke-width="0.8" stroke-opacity="0.3"/>
+
+    <!-- Hand Pointer / Touch Graphic -->
+    <path d="M 12 18 L 28 44 L 20 48 L 14 36 L 4 48 Z" fill="#ffffff" stroke="#111d2c" stroke-width="1.5"/>
+    <text x="0" y="78" fill="#39FF88" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" font-weight="bold">Touch / Mouse Capture</text>
+  </g>
+
+  <!-- Flow Arrow -->
+  <path d="M 330 150 L 510 150" stroke="#00E5FF" stroke-width="2" stroke-dasharray="6,4"/>
+  <polygon points="515,150 505,145 505,155" fill="#00E5FF"/>
+  <text x="420" y="140" fill="#00E5FF" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">Random Spatial Appearance</text>
+</svg>
+

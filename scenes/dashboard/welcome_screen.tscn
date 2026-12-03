@@ -1,0 +1,290 @@
+[gd_scene load_steps=13 format=3 uid="uid://df7w8welcome201"]
+
+[ext_resource type="Script" path="res://scripts/dashboard/welcome_screen.gd" id="1_script"]
+[ext_resource type="Theme" uid="uid://c5q3xoryva001" path="res://resources/theme/oryva_theme.tres" id="2_theme"]
+[ext_resource type="Texture2D" path="res://assets/images/oryva_logo_login.svg" id="3_logo"]
+[ext_resource type="Texture2D" path="res://assets/icons/user_cream.svg" id="4_user"]
+[ext_resource type="Texture2D" path="res://assets/icons/exit_cream.svg" id="5_exit"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header"]
+bg_color = Color(0.207843, 0.282353, 0.239216, 1)
+border_width_bottom = 1
+border_color = Color(0.141176, 0.196078, 0.164706, 1)
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header_icon_btn"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.152941, 0.215686, 0.180392, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.4)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header_icon_btn_hover"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.247059, 0.333333, 0.286275, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.85)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_welcome_panel"]
+content_margin_left = 68.0
+content_margin_top = 58.0
+content_margin_right = 68.0
+content_margin_bottom = 58.0
+bg_color = Color(0.207843, 0.282353, 0.239216, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.141176, 0.196078, 0.164706, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_divider"]
+thickness = 1
+color = Color(0.945098, 0.898039, 0.807843, 0.25)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cta_normal"]
+content_margin_left = 36.0
+content_margin_top = 16.0
+content_margin_right = 36.0
+content_margin_bottom = 16.0
+bg_color = Color(0.85098, 0.294118, 0.207843, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cta_hover"]
+content_margin_left = 36.0
+content_margin_top = 16.0
+content_margin_right = 36.0
+content_margin_bottom = 16.0
+bg_color = Color(0.894118, 0.356863, 0.27451, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cta_pressed"]
+content_margin_left = 36.0
+content_margin_top = 16.0
+content_margin_right = 36.0
+content_margin_bottom = 16.0
+bg_color = Color(0.713725, 0.223529, 0.14902, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cta_disabled"]
+content_margin_left = 36.0
+content_margin_top = 16.0
+content_margin_right = 36.0
+content_margin_bottom = 16.0
+bg_color = Color(0.85098, 0.294118, 0.207843, 0.65)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[node name="WelcomeScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.945098, 0.898039, 0.807843, 1)
+
+[node name="HeaderPanel" type="Panel" parent="."]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 72.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_header")
+
+[node name="HeaderHBox" type="HBoxContainer" parent="HeaderPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = -240.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="HeaderLeftHBox" type="HBoxContainer" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="UserBtn" type="Button" parent="HeaderPanel/HeaderHBox/HeaderLeftHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(44, 42)
+layout_mode = 2
+size_flags_vertical = 4
+tooltip_text = "Sign Out"
+theme_override_styles/normal = SubResource("StyleBoxFlat_header_icon_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_header_icon_btn_hover")
+icon = ExtResource("4_user")
+icon_alignment = 1
+
+[node name="ParticipantNameLabel" type="Label" parent="HeaderPanel/HeaderHBox/HeaderLeftHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 16
+text = "Operator"
+vertical_alignment = 1
+
+[node name="SpacerLeft" type="Control" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HeaderCenterHBox" type="HBoxContainer" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="HeaderLogo" type="TextureRect" parent="HeaderPanel/HeaderHBox/HeaderCenterHBox"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("3_logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HeaderWordmark" type="Label" parent="HeaderPanel/HeaderHBox/HeaderCenterHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 22
+text = "ORIVA"
+vertical_alignment = 1
+
+[node name="SpacerRight" type="Control" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ExitBtn" type="Button" parent="HeaderPanel/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(44, 42)
+layout_mode = 2
+size_flags_vertical = 4
+tooltip_text = "Log Out"
+theme_override_styles/normal = SubResource("StyleBoxFlat_header_icon_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_header_icon_btn_hover")
+icon = ExtResource("5_exit")
+icon_alignment = 1
+
+[node name="MainContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 72.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="WelcomePanel" type="PanelContainer" parent="MainContainer"]
+custom_minimum_size = Vector2(720, 420)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_welcome_panel")
+
+[node name="ContentVBox" type="VBoxContainer" parent="MainContainer/WelcomePanel"]
+layout_mode = 2
+theme_override_constants/separation = 28
+alignment = 1
+
+[node name="WelcomeHeading" type="Label" parent="MainContainer/WelcomePanel/ContentVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 56
+text = "Welcome"
+horizontal_alignment = 1
+
+[node name="ParticipantDetailLabel" type="Label" parent="MainContainer/WelcomePanel/ContentVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "Role • Facility"
+
+[node name="Divider" type="HSeparator" parent="MainContainer/WelcomePanel/ContentVBox"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxFlat_divider")
+
+[node name="AssessmentTitle" type="Label" parent="MainContainer/WelcomePanel/ContentVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_font_sizes/font_size = 34
+text = "ORIVA Visual Assessment"
+horizontal_alignment = 1
+
+[node name="ButtonSpacer" type="Control" parent="MainContainer/WelcomePanel/ContentVBox"]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+
+[node name="ButtonGroup" type="HBoxContainer" parent="MainContainer/WelcomePanel/ContentVBox"]
+layout_mode = 2
+alignment = 1
+
+[node name="BeginAssessmentBtn" type="Button" parent="MainContainer/WelcomePanel/ContentVBox/ButtonGroup"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(440, 76)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_pressed_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_hover_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_focus_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_disabled_color = Color(0.980392, 0.956863, 0.909804, 0.8)
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_cta_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cta_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_cta_pressed")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_cta_disabled")
+theme_override_styles/focus = SubResource("StyleBoxFlat_cta_hover")
+text = "BEGIN ASSESSMENT"

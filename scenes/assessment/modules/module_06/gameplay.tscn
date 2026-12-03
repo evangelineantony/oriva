@@ -1,0 +1,487 @@
+[gd_scene format=3 uid="uid://df7w8m6game001"]
+
+[ext_resource type="Script" path="res://scripts/assessment/modules/module_06/gameplay.gd" id="1_script"]
+[ext_resource type="Theme" uid="uid://c5q3xoryva001" path="res://resources/theme/oryva_theme.tres" id="2_theme"]
+[ext_resource type="Texture2D" path="res://assets/icons/home.svg" id="3_home"]
+[ext_resource type="Texture2D" path="res://assets/icons/exit.svg" id="4_exit"]
+[ext_resource type="Texture2D" path="res://assets/icons/timer_clock.svg" id="5_timer"]
+[ext_resource type="Texture2D" path="res://assets/images/station_environment_bg.jpg" id="env_bg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_arena_frame"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.788235, 0.807843, 0.796078, 0.4)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header"]
+bg_color = Color(0.0666667, 0.0745098, 0.0823529, 0.88)
+border_width_bottom = 1
+border_color = Color(0.788235, 0.807843, 0.796078, 0.45)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_subheader"]
+bg_color = Color(0.0509804, 0.0588235, 0.0666667, 0.86)
+border_width_bottom = 1
+border_color = Color(0.788235, 0.807843, 0.796078, 0.25)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_modal"]
+content_margin_left = 40.0
+content_margin_top = 36.0
+content_margin_right = 40.0
+content_margin_bottom = 36.0
+bg_color = Color(0.0666667, 0.0745098, 0.0823529, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.788235, 0.807843, 0.796078, 0.85)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_action_btn"]
+content_margin_left = 32.0
+content_margin_top = 14.0
+content_margin_right = 32.0
+content_margin_bottom = 14.0
+bg_color = Color(0.658824, 0.85098, 0.211765, 1)
+corner_radius_top_left = 28
+corner_radius_top_right = 28
+corner_radius_bottom_right = 28
+corner_radius_bottom_left = 28
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_action_btn_hover"]
+content_margin_left = 32.0
+content_margin_top = 14.0
+content_margin_right = 32.0
+content_margin_bottom = 14.0
+bg_color = Color(0.721569, 0.894118, 0.321569, 1)
+corner_radius_top_left = 28
+corner_radius_top_right = 28
+corner_radius_bottom_right = 28
+corner_radius_bottom_left = 28
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_confirm_btn"]
+content_margin_left = 36.0
+content_margin_top = 14.0
+content_margin_right = 36.0
+content_margin_bottom = 14.0
+bg_color = Color(0.658824, 0.85098, 0.211765, 1)
+corner_radius_top_left = 26
+corner_radius_top_right = 26
+corner_radius_bottom_right = 26
+corner_radius_bottom_left = 26
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_confirm_btn_hover"]
+content_margin_left = 36.0
+content_margin_top = 14.0
+content_margin_right = 36.0
+content_margin_bottom = 14.0
+bg_color = Color(0.721569, 0.894118, 0.321569, 1)
+corner_radius_top_left = 26
+corner_radius_top_right = 26
+corner_radius_bottom_right = 26
+corner_radius_bottom_left = 26
+
+[node name="MultipleObjectTrackingGame" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="EnvPhotoBg" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("env_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="EnvDarkOverlay" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.0666667, 0.0745098, 0.0823529, 0.48)
+
+[node name="HeaderPanel" type="Panel" parent="."]
+custom_minimum_size = Vector2(0, 68)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_header")
+
+[node name="HeaderHBox" type="HBoxContainer" parent="HeaderPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = -40.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="BackBtn" type="Button" parent="HeaderPanel/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(46, 42)
+layout_mode = 2
+size_flags_vertical = 4
+icon = ExtResource("3_home")
+icon_alignment = 1
+
+[node name="SpacerLeft" type="Control" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HeaderTitleLabel" type="Label" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.886275, 0.898039, 0.890196, 1)
+theme_override_font_sizes/font_size = 15
+text = "MODULE 06: MULTIPLE OBJECT TRACKING"
+vertical_alignment = 1
+
+[node name="SpacerRight" type="Control" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TimerContainer" type="HBoxContainer" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 2
+
+[node name="TimerIcon" type="TextureRect" parent="HeaderPanel/HeaderHBox/TimerContainer"]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("5_timer")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TimerLabel" type="Label" parent="HeaderPanel/HeaderHBox/TimerContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.658824, 0.85098, 0.211765, 1)
+theme_override_font_sizes/font_size = 17
+text = "25:00"
+vertical_alignment = 1
+
+[node name="ExitBtn" type="Button" parent="HeaderPanel/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(46, 42)
+layout_mode = 2
+size_flags_vertical = 4
+icon = ExtResource("4_exit")
+icon_alignment = 1
+
+[node name="SubHeader" type="Panel" parent="."]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 68.0
+offset_bottom = 112.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_subheader")
+
+[node name="SubHBox" type="HBoxContainer" parent="SubHeader"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = -40.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="LevelLabel" type="Label" parent="SubHeader/SubHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.788235, 0.807843, 0.796078, 1)
+theme_override_font_sizes/font_size = 15
+text = "LEVEL 1 OF 3  •  INTRODUCTORY"
+vertical_alignment = 1
+
+[node name="SpacerSub1" type="Control" parent="SubHeader/SubHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CueLabel" type="Label" parent="SubHeader/SubHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.745098, 0.764706, 0.752941, 1)
+theme_override_font_sizes/font_size = 14
+text = "Remember the highlighted target objects..."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SpacerSub2" type="Control" parent="SubHeader/SubHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TrialsLabel" type="Label" parent="SubHeader/SubHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.788235, 0.807843, 0.796078, 1)
+theme_override_font_sizes/font_size = 15
+text = "TRIAL 1 OF 4"
+vertical_alignment = 1
+
+[node name="ArenaArea" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 72.0
+offset_top = 132.0
+offset_right = -72.0
+offset_bottom = -116.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ArenaBg" type="ColorRect" parent="ArenaArea"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="ArenaFrame" type="Panel" parent="ArenaArea"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_arena_frame")
+
+[node name="FixationMarker" type="Control" parent="ArenaArea"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ReticleH" type="ColorRect" parent="ArenaArea/FixationMarker"]
+custom_minimum_size = Vector2(24, 2)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -12.0
+offset_top = -1.0
+offset_right = 12.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0.5)
+
+[node name="ReticleV" type="ColorRect" parent="ArenaArea/FixationMarker"]
+custom_minimum_size = Vector2(2, 24)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1.0
+offset_top = -12.0
+offset_right = 1.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0.5)
+
+[node name="ObjectsContainer" type="Control" parent="ArenaArea"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ConfirmContainer" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -104.0
+offset_bottom = -38.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Center" type="CenterContainer" parent="ConfirmContainer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ConfirmBtn" type="Button" parent="ConfirmContainer/Center"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(320, 52)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_colors/font_pressed_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_colors/font_hover_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_colors/font_focus_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_font_sizes/font_size = 17
+theme_override_styles/normal = SubResource("StyleBoxFlat_confirm_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_confirm_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_confirm_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_confirm_btn_hover")
+text = "CONFIRM SELECTIONS"
+
+[node name="ModalOverlay" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LevelCompleteModal" type="PanelContainer" parent="ModalOverlay"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(720, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_modal")
+
+[node name="VBox" type="VBoxContainer" parent="ModalOverlay/LevelCompleteModal"]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="LevelModalTitle" type="Label" parent="ModalOverlay/LevelCompleteModal/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 28
+text = "LEVEL 1 COMPLETED"
+horizontal_alignment = 1
+
+[node name="LevelModalStats" type="Label" parent="ModalOverlay/LevelCompleteModal/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.788235, 0.807843, 0.796078, 1)
+theme_override_constants/line_spacing = 4
+theme_override_font_sizes/font_size = 17
+text = "Tracking Accuracy: 100%    â€¢    Average RT: 1420 ms"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="LevelModalBtn" type="Button" parent="ModalOverlay/LevelCompleteModal/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(380, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_colors/font_pressed_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_colors/font_hover_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_colors/font_focus_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_action_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_action_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_action_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_action_btn_hover")
+text = "PROCEED TO LEVEL 2: INTERMEDIATE"
+
+[node name="ModuleCompleteModal" type="PanelContainer" parent="ModalOverlay"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(800, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_modal")
+
+[node name="VBox" type="VBoxContainer" parent="ModalOverlay/ModuleCompleteModal"]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="ModuleTitle" type="Label" parent="ModalOverlay/ModuleCompleteModal/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 30
+text = "MODULE 06 COMPLETED"
+horizontal_alignment = 1
+
+[node name="ModuleModalSummary" type="Label" parent="ModalOverlay/ModuleCompleteModal/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(700, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.788235, 0.807843, 0.796078, 1)
+theme_override_constants/line_spacing = 6
+theme_override_font_sizes/font_size = 16
+text = "Overall Tracking Accuracy: 100%  â€¢  Average Reaction Time: 1350 ms\nAll 3 levels completed successfully. Results saved to participant session."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="ModuleContinueBtn" type="Button" parent="ModalOverlay/ModuleCompleteModal/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(380, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_colors/font_pressed_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_colors/font_hover_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_colors/font_focus_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("StyleBoxFlat_action_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_action_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_action_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_action_btn_hover")
+text = "CONTINUE TO MODULE 07"

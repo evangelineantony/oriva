@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340">
+  <defs>
+    <!-- Card gradient background -->
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#21354D"/>
+      <stop offset="100%" stop-color="#1A2B3F"/>
+    </linearGradient>
+    <!-- Focus shift path gradient -->
+    <linearGradient id="pathGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2979FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Panel Inner Frame -->
+  <rect x="0" y="0" width="880" height="340" rx="14" fill="#29425F" stroke="#3A5880" stroke-width="1.5"/>
+
+  <!-- Top Title / Guideline within demo -->
+  <text x="440" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#38BDF8" text-anchor="middle">OPTICAL ACCOMMODATION &amp; FOCUS SHIFT</text>
+  <line x1="300" y1="54" x2="580" y2="54" stroke="#3A5880" stroke-width="1"/>
+
+  <!-- Perspective depth field / convergence grid lines -->
+  <g opacity="0.25" stroke="#959B98" stroke-width="1">
+    <line x1="440" y1="90" x2="120" y2="250"/>
+    <line x1="440" y1="90" x2="300" y2="250"/>
+    <line x1="440" y1="90" x2="580" y2="250"/>
+    <line x1="440" y1="90" x2="760" y2="250"/>
+    <line x1="210" y1="170" x2="670" y2="170" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- LEFT CARD: NEAR TARGET (Close Plane) -->
+  <g transform="translate(80, 75)">
+    <rect x="0" y="0" width="260" height="180" rx="12" fill="url(#cardGrad)" stroke="#00F0FF" stroke-width="1.5"/>
+    <!-- Outer sensory ring -->
+    <circle cx="130" cy="74" r="50" fill="#152436"/>
+    <!-- Large near target (high scale, sharp edges) -->
+    <circle cx="130" cy="74" r="38" fill="none" stroke="#00F0FF" stroke-width="5"/>
+    <circle cx="130" cy="74" r="22" fill="#0F172A" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="130" cy="74" r="9" fill="#00F0FF"/>
+    
+    <!-- Crosshairs -->
+    <line x1="130" y1="16" x2="130" y2="28" stroke="#00F0FF" stroke-width="2"/>
+    <line x1="130" y1="120" x2="130" y2="132" stroke="#00F0FF" stroke-width="2"/>
+    <line x1="72" y1="74" x2="84" y2="74" stroke="#00F0FF" stroke-width="2"/>
+    <line x1="176" y1="74" x2="188" y2="74" stroke="#00F0FF" stroke-width="2"/>
+
+    <!-- Labels -->
+    <text x="130" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">NEAR TARGET</text>
+    <text x="130" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#959B98" text-anchor="middle">Close Viewing Distance</text>
+  </g>
+
+  <!-- CENTER: FOCUS SHIFT DYNAMICS -->
+  <g transform="translate(370, 115)">
+    <!-- Bidirectional Curved Shift Arc -->
+    <path d="M 0,55 Q 70,10 140,55" fill="none" stroke="url(#pathGrad)" stroke-width="3" stroke-dasharray="6 4"/>
+    <polygon points="140,55 130,48 132,58" fill="#38BDF8"/>
+    <polygon points="0,55 10,48 8,58" fill="#00F0FF"/>
+    
+    <!-- Focus Shift Badge -->
+    <rect x="15" y="0" width="110" height="26" rx="13" fill="#1B2D42" stroke="#38BDF8" stroke-width="1"/>
+    <text x="70" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" fill="#38BDF8" text-anchor="middle">RAPID FOCUS</text>
+  </g>
+
+  <!-- RIGHT CARD: FAR TARGET (Distant Plane) -->
+  <g transform="translate(540, 75)">
+    <rect x="0" y="0" width="260" height="180" rx="12" fill="url(#cardGrad)" stroke="#3A5880" stroke-width="1.5"/>
+    <!-- Outer sensory ring -->
+    <circle cx="130" cy="74" r="50" fill="#152436"/>
+    <!-- Small distant target (simulated depth scale) -->
+    <circle cx="130" cy="74" r="18" fill="none" stroke="#38BDF8" stroke-width="3"/>
+    <circle cx="130" cy="74" r="10" fill="#0F172A" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="130" cy="74" r="4" fill="#00F0FF"/>
+    
+    <!-- Distant Crosshairs -->
+    <line x1="130" y1="46" x2="130" y2="52" stroke="#38BDF8" stroke-width="1.5"/>
+    <line x1="130" y1="96" x2="130" y2="102" stroke="#38BDF8" stroke-width="1.5"/>
+    <line x1="102" y1="74" x2="108" y2="74" stroke="#38BDF8" stroke-width="1.5"/>
+    <line x1="152" y1="74" x2="158" y2="74" stroke="#38BDF8" stroke-width="1.5"/>
+
+    <!-- Labels -->
+    <text x="130" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">FAR TARGET</text>
+    <text x="130" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#959B98" text-anchor="middle">Simulated Far Distance</text>
+  </g>
+
+  <!-- Bottom Instructions Pill within demonstration -->
+  <g transform="translate(130, 276)">
+    <rect x="0" y="0" width="620" height="42" rx="21" fill="#1B2D42" stroke="#3A5880" stroke-width="1"/>
+    <!-- Target icon -->
+    <circle cx="32" cy="21" r="11" fill="#0284C7"/>
+    <circle cx="32" cy="21" r="5" fill="#FFFFFF"/>
+    <text x="56" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">TASK: Shift focus rapidly between near and far targets and respond accurately.</text>
+  </g>
+</svg>
+

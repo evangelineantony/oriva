@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="rtDemoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a121e"/>
+      <stop offset="100%" stop-color="#050910"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Panel Background -->
+  <rect width="880" height="340" rx="12" fill="url(#rtDemoBg)"/>
+  <rect width="878" height="338" x="1" y="1" rx="11" fill="none" stroke="#1b2a3f" stroke-width="2"/>
+
+  <!-- Step 1: Ready & Wait -->
+  <g transform="translate(35, 45)">
+    <rect width="230" height="230" rx="8" fill="#000000" stroke="#1c2b3d" stroke-width="1.5"/>
+    <text x="115" y="26" fill="#00E5FF" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" font-weight="bold">1. READY &amp; WAIT</text>
+    
+    <!-- Central Fixation Crosshair -->
+    <line x1="103" y1="115" x2="127" y2="115" stroke="#3d5675" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="115" y1="103" x2="115" y2="127" stroke="#3d5675" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <!-- Timing delay label -->
+    <text x="115" y="165" fill="#627d98" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">Random Delay: 1.5 – 3.5s</text>
+    <text x="115" y="185" fill="#f87171" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle">Do not tap before stimulus!</text>
+  </g>
+
+  <!-- Arrow 1 to 2 -->
+  <g transform="translate(285, 150)">
+    <line x1="0" y1="0" x2="20" y2="0" stroke="#00E5FF" stroke-width="2.5" stroke-linecap="round"/>
+    <polygon points="20,-5 28,0 20,5" fill="#00E5FF"/>
+  </g>
+
+  <!-- Step 2: Target Appears -->
+  <g transform="translate(325, 45)">
+    <rect width="230" height="230" rx="8" fill="#000000" stroke="#1c2b3d" stroke-width="1.5"/>
+    <text x="115" y="26" fill="#00E5FF" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" font-weight="bold">2. TARGET STIMULUS</text>
+    
+    <!-- Calibrated Circular Stimulus -->
+    <circle cx="115" cy="115" r="42" fill="#031628" stroke="#00E5FF" stroke-width="3.5"/>
+    <circle cx="115" cy="115" r="28" fill="#00E5FF"/>
+    <circle cx="115" cy="115" r="10" fill="#ffffff"/>
+    
+    <text x="115" y="185" fill="#00E5FF" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" font-weight="bold">STIMULUS ONSET</text>
+    <text x="115" y="202" fill="#889bb0" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle">Timer starts at 0 ms</text>
+  </g>
+
+  <!-- Arrow 2 to 3 -->
+  <g transform="translate(575, 150)">
+    <line x1="0" y1="0" x2="20" y2="0" stroke="#39FF88" stroke-width="2.5" stroke-linecap="round"/>
+    <polygon points="20,-5 28,0 20,5" fill="#39FF88"/>
+  </g>
+
+  <!-- Step 3: Fast Touch Response -->
+  <g transform="translate(615, 45)">
+    <rect width="230" height="230" rx="8" fill="#000000" stroke="#1c2b3d" stroke-width="1.5"/>
+    <text x="115" y="26" fill="#39FF88" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" font-weight="bold">3. INSTANT TAP</text>
+    
+    <!-- Target with Hit Indication -->
+    <circle cx="115" cy="115" r="42" fill="#04261a" stroke="#39FF88" stroke-width="3.5"/>
+    <circle cx="115" cy="115" r="28" fill="#39FF88"/>
+    <circle cx="115" cy="115" r="10" fill="#ffffff"/>
+    
+    <!-- Tap Touch Ring Feedback -->
+    <circle cx="115" cy="115" r="54" fill="none" stroke="#39FF88" stroke-width="1.5" stroke-dasharray="4,4"/>
+    
+    <!-- Score Display -->
+    <rect x="45" y="176" width="140" height="30" rx="6" fill="#0a2318" stroke="#39FF88" stroke-width="1"/>
+    <text x="115" y="196" fill="#39FF88" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle" font-weight="bold">RT: 218 ms</text>
+  </g>
+</svg>
+

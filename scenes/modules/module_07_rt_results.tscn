@@ -1,0 +1,395 @@
+[gd_scene format=3 uid="uid://xd4emknv1uhk"]
+
+[ext_resource type="Script" path="res://scripts/modules/module_07_rt_results.gd" id="1_script"]
+[ext_resource type="Theme" uid="uid://c5q3xoryva001" path="res://resources/theme/oryva_theme.tres" id="2_theme"]
+[ext_resource type="Texture2D" path="res://assets/images/oryva_logo_login.svg" id="3_logo"]
+[ext_resource type="Texture2D" path="res://assets/icons/home_cream.svg" id="4_home"]
+[ext_resource type="Texture2D" path="res://assets/icons/timer_cream.svg" id="5_timer"]
+[ext_resource type="Texture2D" path="res://assets/icons/bluetooth_cream.svg" id="6_bt"]
+[ext_resource type="Texture2D" path="res://assets/icons/help_cream.svg" id="7_help"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header"]
+bg_color = Color(0.207843, 0.282353, 0.239216, 1)
+border_width_bottom = 1
+border_color = Color(0.141176, 0.196078, 0.164706, 1)
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header_btn"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.152941, 0.215686, 0.180392, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.4)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header_btn_hover"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.247059, 0.333333, 0.286275, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.85)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_results_card"]
+content_margin_left = 44.0
+content_margin_top = 34.0
+content_margin_right = 44.0
+content_margin_bottom = 34.0
+bg_color = Color(0.207843, 0.282353, 0.239216, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.141176, 0.196078, 0.164706, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_divider"]
+thickness = 1
+color = Color(0.945098, 0.898039, 0.807843, 0.22)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cta_normal"]
+content_margin_left = 40.0
+content_margin_top = 16.0
+content_margin_right = 40.0
+content_margin_bottom = 16.0
+bg_color = Color(0.85098, 0.294118, 0.207843, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cta_hover"]
+content_margin_left = 40.0
+content_margin_top = 16.0
+content_margin_right = 40.0
+content_margin_bottom = 16.0
+bg_color = Color(0.894118, 0.356863, 0.27451, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[node name="Module07RtResults" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.945098, 0.898039, 0.807843, 1)
+
+[node name="HeaderPanel" type="Panel" parent="."]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 72.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_header")
+
+[node name="HeaderHBox" type="HBoxContainer" parent="HeaderPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = -240.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="HomeBtn" type="Button" parent="HeaderPanel/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(46, 42)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_header_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_header_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_header_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_header_btn_hover")
+icon = ExtResource("4_home")
+icon_alignment = 1
+
+[node name="SpacerLeft" type="Control" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HeaderLogo" type="TextureRect" parent="HeaderPanel/HeaderHBox"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("3_logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HeaderTitleLabel" type="Label" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 20
+text = "REACTION TIME"
+vertical_alignment = 1
+
+[node name="SpacerRight" type="Control" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TimerIcon" type="TextureRect" parent="HeaderPanel/HeaderHBox"]
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("5_timer")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TimerLabel" type="Label" parent="HeaderPanel/HeaderHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 19
+text = "25:00"
+vertical_alignment = 1
+
+[node name="BluetoothBtn" type="Button" parent="HeaderPanel/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(44, 42)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_header_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_header_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_header_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_header_btn_hover")
+icon = ExtResource("6_bt")
+icon_alignment = 1
+
+[node name="HelpBtn" type="Button" parent="HeaderPanel/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(44, 42)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_header_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_header_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_header_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_header_btn_hover")
+icon = ExtResource("7_help")
+icon_alignment = 1
+
+[node name="MainCenter" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 120.0
+offset_top = 72.0
+offset_right = -120.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MediumResultsBox" type="VBoxContainer" parent="MainCenter"]
+custom_minimum_size = Vector2(920, 0)
+layout_mode = 2
+theme_override_constants/separation = 22
+alignment = 1
+
+[node name="ResultsTitle" type="Label" parent="MainCenter/MediumResultsBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.207843, 0.282353, 0.239216, 1)
+theme_override_font_sizes/font_size = 42
+text = "REACTION TIME RESULTS"
+horizontal_alignment = 1
+
+[node name="MetricsCard" type="PanelContainer" parent="MainCenter/MediumResultsBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_results_card")
+
+[node name="MetricsVBox" type="VBoxContainer" parent="MainCenter/MediumResultsBox/MetricsCard"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="RowAvg" type="HBoxContainer" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 28
+
+[node name="Lbl" type="Label" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox/RowAvg"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 20
+text = "Average Reaction Time"
+
+[node name="AvgRtValue" type="Label" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox/RowAvg"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.49, 0.4, 1)
+theme_override_font_sizes/font_size = 22
+text = "--"
+
+[node name="Div1" type="HSeparator" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxFlat_divider")
+
+[node name="RowT1" type="HBoxContainer" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 28
+
+[node name="Lbl" type="Label" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox/RowT1"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 0.88)
+theme_override_font_sizes/font_size = 20
+text = "Trial 1 Reaction Time"
+
+[node name="Trial1Value" type="Label" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox/RowT1"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 20
+text = "--"
+
+[node name="Div2" type="HSeparator" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxFlat_divider")
+
+[node name="RowT2" type="HBoxContainer" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 28
+
+[node name="Lbl" type="Label" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox/RowT2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 0.88)
+theme_override_font_sizes/font_size = 20
+text = "Trial 2 Reaction Time"
+
+[node name="Trial2Value" type="Label" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox/RowT2"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 20
+text = "--"
+
+[node name="Div3" type="HSeparator" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxFlat_divider")
+
+[node name="RowT3" type="HBoxContainer" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 28
+
+[node name="Lbl" type="Label" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox/RowT3"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 0.88)
+theme_override_font_sizes/font_size = 20
+text = "Trial 3 Reaction Time"
+
+[node name="Trial3Value" type="Label" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox/RowT3"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 20
+text = "--"
+
+[node name="Div4" type="HSeparator" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxFlat_divider")
+
+[node name="RowErrors" type="HBoxContainer" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 28
+
+[node name="Lbl" type="Label" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox/RowErrors"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 0.88)
+theme_override_font_sizes/font_size = 20
+text = "Incorrect or Missed Responses"
+
+[node name="ErrorsValue" type="Label" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox/RowErrors"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 20
+text = "--"
+
+[node name="Div5" type="HSeparator" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxFlat_divider")
+
+[node name="RowDuration" type="HBoxContainer" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 28
+
+[node name="Lbl" type="Label" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox/RowDuration"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 0.88)
+theme_override_font_sizes/font_size = 20
+text = "Total Assessment Duration"
+
+[node name="DurationValue" type="Label" parent="MainCenter/MediumResultsBox/MetricsCard/MetricsVBox/RowDuration"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 20
+text = "--"
+
+[node name="MethodNoteLabel" type="Label" parent="MainCenter/MediumResultsBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.207843, 0.282353, 0.239216, 0.8)
+theme_override_font_sizes/font_size = 15
+text = "3 unscored practice trials excluded from formal score."
+horizontal_alignment = 1
+
+[node name="BtnRow" type="HBoxContainer" parent="MainCenter/MediumResultsBox"]
+layout_mode = 2
+alignment = 1
+
+[node name="ContinueBtn" type="Button" parent="MainCenter/MediumResultsBox/BtnRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(360, 68)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_hover_color = Color(1, 0.99, 0.96, 1)
+theme_override_colors/font_pressed_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_focus_color = Color(1, 0.99, 0.96, 1)
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_cta_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cta_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_cta_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_cta_hover")
+text = "CONTINUE"

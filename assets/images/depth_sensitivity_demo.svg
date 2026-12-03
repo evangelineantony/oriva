@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300">
+  <!-- ORIVA Module 4: Depth Sensitivity 3-Stage Illustration (60:30:10 Cream/Juniper/Sriracha, zero SVG text) -->
+
+  <!-- Stage 1: Level 1 (+24% Disparity, 3 Targets) -->
+  <g transform="translate(30, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+
+    <g transform="translate(66, 114)">
+      <circle cx="0" cy="0" r="22" fill="#3E4340" stroke="#5A615D" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#545A57" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="5" fill="#545A57"/>
+    </g>
+    <!-- Odd Target (+24% optic disparity) -->
+    <g transform="translate(130, 114)">
+      <circle cx="0" cy="0" r="29" fill="#3E4340" stroke="#5A615D" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="19" fill="none" stroke="#545A57" stroke-width="1.6"/>
+      <circle cx="0" cy="0" r="7" fill="#545A57"/>
+      <circle cx="0" cy="0" r="35" fill="none" stroke="#D94B35" stroke-width="3" stroke-dasharray="6 4"/>
+    </g>
+    <g transform="translate(194, 114)">
+      <circle cx="0" cy="0" r="22" fill="#3E4340" stroke="#5A615D" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#545A57" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="5" fill="#545A57"/>
+    </g>
+
+    <g transform="translate(148, 126) rotate(24)">
+      <path d="M -8,0 C -8,-10 8,-10 8,0 L 9,54 C 9,61 -9,61 -9,54 Z" fill="#F1E5CE" stroke="#35483D" stroke-width="2.5"/>
+      <ellipse cx="0" cy="-2" rx="4" ry="5" fill="#D94B35"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 304 150 L 336 150" stroke="#D94B35" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="326,140 338,150 326,160" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 2: Level 2 (+12% Disparity, 4 Targets) -->
+  <g transform="translate(350, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+
+    <g transform="translate(56, 114)">
+      <circle cx="0" cy="0" r="22" fill="#3E4340" stroke="#5A615D" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#545A57" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(106, 114)">
+      <circle cx="0" cy="0" r="22" fill="#3E4340" stroke="#5A615D" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#545A57" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(156, 114)">
+      <circle cx="0" cy="0" r="25.5" fill="#3E4340" stroke="#5A615D" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="16.5" fill="none" stroke="#545A57" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="31.5" fill="none" stroke="#D94B35" stroke-width="2.5" stroke-dasharray="6 4"/>
+    </g>
+    <g transform="translate(206, 114)">
+      <circle cx="0" cy="0" r="22" fill="#3E4340" stroke="#5A615D" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#545A57" stroke-width="1.5"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 624 150 L 656 150" stroke="#D94B35" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="646,140 658,150 646,160" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 3: Level 3 (+6% Fine Disparity, 4 Targets) -->
+  <g transform="translate(670, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+
+    <g transform="translate(56, 114)">
+      <circle cx="0" cy="0" r="22" fill="#3E4340" stroke="#5A615D" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#545A57" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(106, 114)">
+      <circle cx="0" cy="0" r="22" fill="#3E4340" stroke="#5A615D" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#545A57" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(156, 114)">
+      <circle cx="0" cy="0" r="22" fill="#3E4340" stroke="#5A615D" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#545A57" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(206, 114)">
+      <circle cx="0" cy="0" r="24" fill="#3E4340" stroke="#5A615D" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="15.5" fill="none" stroke="#545A57" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="29" fill="none" stroke="#D94B35" stroke-width="2" stroke-dasharray="6 4"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+    </g>
+  </g>
+</svg>

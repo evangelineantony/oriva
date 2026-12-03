@@ -1,0 +1,299 @@
+[gd_scene load_steps=12 format=3 uid="uid://df7w8welcome202"]
+
+[ext_resource type="Script" path="res://scripts/dashboard/welcome_screen.gd" id="1_script"]
+[ext_resource type="Theme" uid="uid://c5q3xoryva001" path="res://resources/theme/oryva_theme.tres" id="2_theme"]
+[ext_resource type="Texture2D" path="res://assets/images/oryva_logo.svg" id="3_logo"]
+[ext_resource type="Texture2D" path="res://assets/icons/user.svg" id="4_user"]
+[ext_resource type="Texture2D" path="res://assets/icons/exit.svg" id="5_exit"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header"]
+bg_color = Color(0.0823529, 0.0941176, 0.105882, 1)
+border_width_bottom = 1
+border_color = Color(0.788235, 0.807843, 0.796078, 0.45)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header_icon_btn"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.14902, 0.168627, 0.180392, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.788235, 0.807843, 0.796078, 0.75)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_white_panel"]
+content_margin_left = 64.0
+content_margin_top = 54.0
+content_margin_right = 64.0
+content_margin_bottom = 48.0
+bg_color = Color(0.109804, 0.12549, 0.137255, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.788235, 0.807843, 0.796078, 0.6)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_color = Color(0, 0, 0, 0.35)
+shadow_size = 16
+shadow_offset = Vector2(0, 4)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pill_blue_normal"]
+content_margin_left = 36.0
+content_margin_top = 16.0
+content_margin_right = 36.0
+content_margin_bottom = 16.0
+bg_color = Color(0.658824, 0.85098, 0.211765, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+shadow_color = Color(0.658824, 0.85098, 0.211765, 0.28)
+shadow_size = 10
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pill_blue_hover"]
+content_margin_left = 36.0
+content_margin_top = 16.0
+content_margin_right = 36.0
+content_margin_bottom = 16.0
+bg_color = Color(0.721569, 0.894118, 0.321569, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+shadow_color = Color(0.658824, 0.85098, 0.211765, 0.38)
+shadow_size = 14
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pill_blue_pressed"]
+content_margin_left = 36.0
+content_margin_top = 16.0
+content_margin_right = 36.0
+content_margin_bottom = 16.0
+bg_color = Color(0.541176, 0.721569, 0.133333, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+
+[node name="WelcomeScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+
+[node name="HeaderPanel" type="Panel" parent="."]
+custom_minimum_size = Vector2(0, 68)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_header")
+
+[node name="HeaderHBox" type="HBoxContainer" parent="HeaderPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 48.0
+offset_right = -48.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="HeaderLeftHBox" type="HBoxContainer" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="UserBtn" type="Button" parent="HeaderPanel/HeaderHBox/HeaderLeftHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(46, 42)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_header_icon_btn")
+icon = ExtResource("4_user")
+icon_alignment = 1
+
+[node name="HeaderParticipantLabel" type="Label" parent="HeaderPanel/HeaderHBox/HeaderLeftHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.788235, 0.807843, 0.796078, 1)
+theme_override_font_sizes/font_size = 14
+text = "Participant Profile"
+vertical_alignment = 1
+
+[node name="SpacerLeft" type="Control" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HeaderCenterHBox" type="HBoxContainer" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="HeaderLogo" type="TextureRect" parent="HeaderPanel/HeaderHBox/HeaderCenterHBox"]
+custom_minimum_size = Vector2(170, 36)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("3_logo")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="HeaderWordmark" type="Label" parent="HeaderPanel/HeaderHBox/HeaderCenterHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 15
+text = "ORYVA VISUAL ASSESSMENT SYSTEM"
+vertical_alignment = 1
+
+[node name="SpacerRight" type="Control" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ExitBtn" type="Button" parent="HeaderPanel/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(46, 42)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_header_icon_btn")
+icon = ExtResource("5_exit")
+icon_alignment = 1
+
+[node name="MainContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="WhiteContentPanel" type="PanelContainer" parent="MainContainer"]
+custom_minimum_size = Vector2(1520, 840)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_white_panel")
+
+[node name="ContentVBox" type="VBoxContainer" parent="MainContainer/WhiteContentPanel"]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="HeadingGroup" type="VBoxContainer" parent="MainContainer/WhiteContentPanel/ContentVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="WelcomeHeading" type="Label" parent="MainContainer/WhiteContentPanel/ContentVBox/HeadingGroup"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.972549, 0.980392, 0.988235, 1)
+theme_override_font_sizes/font_size = 40
+text = "Welcome, let's get started."
+horizontal_alignment = 1
+
+[node name="ParticipantHBox" type="HBoxContainer" parent="MainContainer/WhiteContentPanel/ContentVBox/HeadingGroup"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="ParticipantNameLabel" type="Label" parent="MainContainer/WhiteContentPanel/ContentVBox/HeadingGroup/ParticipantHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.788235, 0.807843, 0.796078, 1)
+theme_override_font_sizes/font_size = 16
+text = "Participant Name"
+
+[node name="Dot" type="Label" parent="MainContainer/WhiteContentPanel/ContentVBox/HeadingGroup/ParticipantHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.584314, 0.607843, 0.596078, 1)
+text = "•"
+
+[node name="ParticipantDetailLabel" type="Label" parent="MainContainer/WhiteContentPanel/ContentVBox/HeadingGroup/ParticipantHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.788235, 0.807843, 0.796078, 1)
+theme_override_font_sizes/font_size = 15
+text = "Role • Facility"
+
+[node name="SpacerTop" type="Control" parent="MainContainer/WhiteContentPanel/ContentVBox"]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="PlanGroup" type="VBoxContainer" parent="MainContainer/WhiteContentPanel/ContentVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="PlanSubtitle" type="Label" parent="MainContainer/WhiteContentPanel/ContentVBox/PlanGroup"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.788235, 0.807843, 0.796078, 1)
+theme_override_font_sizes/font_size = 22
+text = "Your Assessment Plan"
+horizontal_alignment = 1
+
+[node name="PlanTitle" type="Label" parent="MainContainer/WhiteContentPanel/ContentVBox/PlanGroup"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.972549, 0.980392, 0.988235, 1)
+theme_override_font_sizes/font_size = 36
+text = "ORYVA Visual Assessment"
+horizontal_alignment = 1
+
+[node name="SpacerMiddle" type="Control" parent="MainContainer/WhiteContentPanel/ContentVBox"]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+
+[node name="ButtonGroup" type="HBoxContainer" parent="MainContainer/WhiteContentPanel/ContentVBox"]
+layout_mode = 2
+alignment = 1
+
+[node name="BeginAssessmentBtn" type="Button" parent="MainContainer/WhiteContentPanel/ContentVBox/ButtonGroup"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(380, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_colors/font_pressed_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_colors/font_hover_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_colors/font_focus_color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_pill_blue_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pill_blue_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_pill_blue_pressed")
+theme_override_styles/focus = SubResource("StyleBoxFlat_pill_blue_hover")
+text = "BEGIN ASSESSMENT"
+
+[node name="SpacerBottom" type="Control" parent="MainContainer/WhiteContentPanel/ContentVBox"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+
+[node name="FooterText" type="Label" parent="MainContainer/WhiteContentPanel/ContentVBox"]
+custom_minimum_size = Vector2(880, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.584314, 0.607843, 0.596078, 1)
+theme_override_constants/line_spacing = 4
+theme_override_font_sizes/font_size = 15
+text = "Your assessment is designed to evaluate your visual performance. Follow the instructions provided throughout each assessment module and do your best."
+horizontal_alignment = 1
+autowrap_mode = 2

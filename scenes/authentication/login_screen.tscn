@@ -1,0 +1,503 @@
+[gd_scene load_steps=20 format=3 uid="uid://bvyg7oryva101"]
+
+[ext_resource type="Script" path="res://scripts/authentication/login_screen.gd" id="1_script"]
+[ext_resource type="Theme" uid="uid://c5q3xoryva001" path="res://resources/theme/oryva_theme.tres" id="2_theme"]
+[ext_resource type="Texture2D" path="res://assets/images/oryva_logo_login.svg" id="3_logo"]
+[ext_resource type="Texture2D" path="res://assets/icons/eye_cream.svg" id="4_eye"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_login_card"]
+content_margin_left = 44.0
+content_margin_top = 40.0
+content_margin_right = 44.0
+content_margin_bottom = 40.0
+bg_color = Color(0.207843, 0.282353, 0.239216, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.141176, 0.196078, 0.164706, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_separator"]
+thickness = 1
+color = Color(0.945098, 0.898039, 0.807843, 0.28)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_input_normal"]
+content_margin_left = 18.0
+content_margin_top = 14.0
+content_margin_right = 18.0
+content_margin_bottom = 14.0
+bg_color = Color(0.152941, 0.215686, 0.180392, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.42)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_input_focus"]
+content_margin_left = 18.0
+content_margin_top = 14.0
+content_margin_right = 18.0
+content_margin_bottom = 14.0
+bg_color = Color(0.129412, 0.188235, 0.152941, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.85098, 0.294118, 0.207843, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_icon_btn_normal"]
+bg_color = Color(0.152941, 0.215686, 0.180392, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.42)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_icon_btn_hover"]
+bg_color = Color(0.180392, 0.25098, 0.211765, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.85)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_icon_btn_pressed"]
+bg_color = Color(0.129412, 0.188235, 0.152941, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.85098, 0.294118, 0.207843, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_error"]
+content_margin_left = 16.0
+content_margin_top = 12.0
+content_margin_right = 16.0
+content_margin_bottom = 12.0
+bg_color = Color(0.239216, 0.12549, 0.109804, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.85098, 0.294118, 0.207843, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_login_btn_normal"]
+content_margin_left = 24.0
+content_margin_top = 16.0
+content_margin_right = 24.0
+content_margin_bottom = 16.0
+bg_color = Color(0.85098, 0.294118, 0.207843, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_login_btn_hover"]
+content_margin_left = 24.0
+content_margin_top = 16.0
+content_margin_right = 24.0
+content_margin_bottom = 16.0
+bg_color = Color(0.894118, 0.356863, 0.27451, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_login_btn_pressed"]
+content_margin_left = 24.0
+content_margin_top = 16.0
+content_margin_right = 24.0
+content_margin_bottom = 16.0
+bg_color = Color(0.713725, 0.223529, 0.14902, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_login_btn_disabled"]
+content_margin_left = 24.0
+content_margin_top = 16.0
+content_margin_right = 24.0
+content_margin_bottom = 16.0
+bg_color = Color(0.85098, 0.294118, 0.207843, 0.65)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_demo_toggle_normal"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+bg_color = Color(0.168627, 0.231373, 0.196078, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.35)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_demo_toggle_hover"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+bg_color = Color(0.247059, 0.333333, 0.286275, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.85)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_demo_panel"]
+content_margin_left = 16.0
+content_margin_top = 14.0
+content_margin_right = 16.0
+content_margin_bottom = 14.0
+bg_color = Color(0.152941, 0.215686, 0.180392, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.38)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[node name="LoginScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.945098, 0.898039, 0.807843, 1)
+
+[node name="CenterArea" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LoginCard" type="PanelContainer" parent="CenterArea"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(620, 560)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_login_card")
+
+[node name="CardVBox" type="VBoxContainer" parent="CenterArea/LoginCard"]
+layout_mode = 2
+theme_override_constants/separation = 22
+alignment = 1
+
+[node name="LogoContainer" type="VBoxContainer" parent="CenterArea/LoginCard/CardVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="BrandRow" type="HBoxContainer" parent="CenterArea/LoginCard/CardVBox/LogoContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="Logo" type="TextureRect" parent="CenterArea/LoginCard/CardVBox/LogoContainer/BrandRow"]
+custom_minimum_size = Vector2(86, 86)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("3_logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BrandTextVBox" type="VBoxContainer" parent="CenterArea/LoginCard/CardVBox/LogoContainer/BrandRow"]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="BrandName" type="Label" parent="CenterArea/LoginCard/CardVBox/LogoContainer/BrandRow/BrandTextVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 42
+text = "ORIVA"
+
+[node name="BrandSubline" type="HSeparator" parent="CenterArea/LoginCard/CardVBox/LogoContainer/BrandRow/BrandTextVBox"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxFlat_separator")
+
+[node name="BrandSubtitle" type="Label" parent="CenterArea/LoginCard/CardVBox/LogoContainer/BrandRow/BrandTextVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 0.82)
+theme_override_font_sizes/font_size = 11
+text = "VISUAL PERFORMANCE SYSTEM"
+
+[node name="Divider" type="HSeparator" parent="CenterArea/LoginCard/CardVBox"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxFlat_separator")
+
+[node name="FormContainer" type="VBoxContainer" parent="CenterArea/LoginCard/CardVBox"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="UsernameGroup" type="VBoxContainer" parent="CenterArea/LoginCard/CardVBox/FormContainer"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="EmailLabel" type="Label" parent="CenterArea/LoginCard/CardVBox/FormContainer/UsernameGroup"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 14
+text = "EMAIL ADDRESS"
+
+[node name="EmailInput" type="LineEdit" parent="CenterArea/LoginCard/CardVBox/FormContainer/UsernameGroup"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_placeholder_color = Color(0.752941, 0.788235, 0.745098, 1)
+theme_override_colors/caret_color = Color(0.85098, 0.294118, 0.207843, 1)
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_input_normal")
+theme_override_styles/focus = SubResource("StyleBoxFlat_input_focus")
+placeholder_text = "Enter your email address"
+virtual_keyboard_type = 6
+caret_blink = true
+
+[node name="PasswordGroup" type="VBoxContainer" parent="CenterArea/LoginCard/CardVBox/FormContainer"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="LoginCodeLabel" type="Label" parent="CenterArea/LoginCard/CardVBox/FormContainer/PasswordGroup"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 14
+text = "LOGIN CODE"
+
+[node name="PasswordHBox" type="HBoxContainer" parent="CenterArea/LoginCard/CardVBox/FormContainer/PasswordGroup"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="LoginCodeInput" type="LineEdit" parent="CenterArea/LoginCard/CardVBox/FormContainer/PasswordGroup/PasswordHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_placeholder_color = Color(0.752941, 0.788235, 0.745098, 1)
+theme_override_colors/caret_color = Color(0.85098, 0.294118, 0.207843, 1)
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_input_normal")
+theme_override_styles/focus = SubResource("StyleBoxFlat_input_focus")
+placeholder_text = "Enter your 4-digit code"
+max_length = 4
+virtual_keyboard_type = 2
+secret = true
+caret_blink = true
+
+[node name="ToggleCodeBtn" type="Button" parent="CenterArea/LoginCard/CardVBox/FormContainer/PasswordGroup/PasswordHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(62, 62)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_icon_btn_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_icon_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_icon_btn_pressed")
+theme_override_styles/focus = SubResource("StyleBoxFlat_icon_btn_hover")
+icon = ExtResource("4_eye")
+icon_alignment = 1
+
+[node name="ErrorPanel" type="PanelContainer" parent="CenterArea/LoginCard/CardVBox/FormContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_error")
+
+[node name="ErrorLabel" type="Label" parent="CenterArea/LoginCard/CardVBox/FormContainer/ErrorPanel"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 14
+text = "Invalid credentials."
+autowrap_mode = 2
+
+[node name="LoginBtnSpacer" type="Control" parent="CenterArea/LoginCard/CardVBox/FormContainer"]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+
+[node name="LoginBtn" type="Button" parent="CenterArea/LoginCard/CardVBox/FormContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_pressed_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_hover_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_focus_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_disabled_color = Color(0.980392, 0.956863, 0.909804, 0.8)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("StyleBoxFlat_login_btn_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_login_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_login_btn_pressed")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_login_btn_disabled")
+theme_override_styles/focus = SubResource("StyleBoxFlat_login_btn_hover")
+text = "LOG IN"
+
+[node name="DemoToggleBtn" type="Button" parent="CenterArea/LoginCard/CardVBox/FormContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 0.9)
+theme_override_colors/font_pressed_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_hover_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_focus_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxFlat_demo_toggle_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_demo_toggle_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_demo_toggle_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_demo_toggle_hover")
+text = "SHOW DEMO LOGIN"
+
+[node name="DemoPanel" type="PanelContainer" parent="CenterArea/LoginCard/CardVBox/FormContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_demo_panel")
+
+[node name="DemoVBox" type="VBoxContainer" parent="CenterArea/LoginCard/CardVBox/FormContainer/DemoPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="DemoUserRow" type="HBoxContainer" parent="CenterArea/LoginCard/CardVBox/FormContainer/DemoPanel/DemoVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="DemoEmailTitle" type="Label" parent="CenterArea/LoginCard/CardVBox/FormContainer/DemoPanel/DemoVBox/DemoUserRow"]
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.752941, 0.788235, 0.745098, 1)
+theme_override_font_sizes/font_size = 12
+text = "DEMO EMAIL"
+vertical_alignment = 1
+
+[node name="DemoEmailValue" type="Label" parent="CenterArea/LoginCard/CardVBox/FormContainer/DemoPanel/DemoVBox/DemoUserRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 15
+text = ""
+vertical_alignment = 1
+
+[node name="CopyDemoEmailBtn" type="Button" parent="CenterArea/LoginCard/CardVBox/FormContainer/DemoPanel/DemoVBox/DemoUserRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(88, 36)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_colors/font_hover_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_focus_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_pressed_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_font_sizes/font_size = 12
+theme_override_styles/normal = SubResource("StyleBoxFlat_demo_toggle_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_demo_toggle_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_demo_toggle_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_demo_toggle_hover")
+text = "COPY"
+
+[node name="DemoPassRow" type="HBoxContainer" parent="CenterArea/LoginCard/CardVBox/FormContainer/DemoPanel/DemoVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="DemoCodeTitle" type="Label" parent="CenterArea/LoginCard/CardVBox/FormContainer/DemoPanel/DemoVBox/DemoPassRow"]
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.752941, 0.788235, 0.745098, 1)
+theme_override_font_sizes/font_size = 12
+text = "DEMO LOGIN CODE"
+vertical_alignment = 1
+
+[node name="DemoCodeValue" type="Label" parent="CenterArea/LoginCard/CardVBox/FormContainer/DemoPanel/DemoVBox/DemoPassRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 15
+text = ""
+vertical_alignment = 1
+
+[node name="CopyDemoCodeBtn" type="Button" parent="CenterArea/LoginCard/CardVBox/FormContainer/DemoPanel/DemoVBox/DemoPassRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(88, 36)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_colors/font_hover_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_focus_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_pressed_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_font_sizes/font_size = 12
+theme_override_styles/normal = SubResource("StyleBoxFlat_demo_toggle_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_demo_toggle_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_demo_toggle_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_demo_toggle_hover")
+text = "COPY"

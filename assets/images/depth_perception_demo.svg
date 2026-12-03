@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300">
+  <!-- ORIVA Module 3: 3-Stage Perspective 3D Sphere Depth Perception Illustration (zero SVG text, distinct from M2 rings) -->
+
+  <!-- Stage 1: Prominent Closer 3D Sphere (+24%) -->
+  <g transform="translate(30, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+    <!-- Perspective horizon + ground lines -->
+    <line x1="28" y1="68" x2="232" y2="68" stroke="#35483D" stroke-opacity="0.28" stroke-width="1.5"/>
+    <line x1="36" y1="194" x2="88" y2="68" stroke="#35483D" stroke-opacity="0.16" stroke-width="1.2"/>
+    <line x1="130" y1="194" x2="130" y2="68" stroke="#35483D" stroke-opacity="0.16" stroke-width="1.2"/>
+    <line x1="224" y1="194" x2="172" y2="68" stroke="#35483D" stroke-opacity="0.16" stroke-width="1.2"/>
+
+    <!-- Reference spheres -->
+    <g transform="translate(56, 118)">
+      <ellipse cx="0" cy="27" rx="18" ry="4.5" fill="#35483D" fill-opacity="0.22"/>
+      <circle cx="0" cy="0" r="20" fill="#3E4642" stroke="#24322A" stroke-width="1.4"/>
+      <circle cx="-6" cy="-6" r="7" fill="#959D98" fill-opacity="0.38"/>
+    </g>
+    <!-- CLOSER target sphere (+24% scale, forward shadow, Sriracha selection ring) -->
+    <g transform="translate(106, 126)">
+      <ellipse cx="0" cy="34" rx="24" ry="6" fill="#35483D" fill-opacity="0.26"/>
+      <circle cx="0" cy="0" r="27" fill="#3E4642" stroke="#24322A" stroke-width="1.6"/>
+      <circle cx="-8" cy="-8" r="9.5" fill="#959D98" fill-opacity="0.38"/>
+      <circle cx="0" cy="0" r="33" fill="none" stroke="#D94B35" stroke-width="3" stroke-dasharray="6 4"/>
+    </g>
+    <g transform="translate(158, 118)">
+      <ellipse cx="0" cy="27" rx="18" ry="4.5" fill="#35483D" fill-opacity="0.22"/>
+      <circle cx="0" cy="0" r="20" fill="#3E4642" stroke="#24322A" stroke-width="1.4"/>
+      <circle cx="-6" cy="-6" r="7" fill="#959D98" fill-opacity="0.38"/>
+    </g>
+    <g transform="translate(206, 118)">
+      <ellipse cx="0" cy="27" rx="18" ry="4.5" fill="#35483D" fill-opacity="0.22"/>
+      <circle cx="0" cy="0" r="20" fill="#3E4642" stroke="#24322A" stroke-width="1.4"/>
+      <circle cx="-6" cy="-6" r="7" fill="#959D98" fill-opacity="0.38"/>
+    </g>
+
+    <!-- Tap Finger -->
+    <g transform="translate(124, 140) rotate(24)">
+      <path d="M -8,0 C -8,-10 8,-10 8,0 L 9,50 C 9,57 -9,57 -9,50 Z" fill="#F1E5CE" stroke="#35483D" stroke-width="2.5"/>
+      <ellipse cx="0" cy="-2" rx="4" ry="5" fill="#D94B35"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 304 150 L 336 150" stroke="#D94B35" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="326,140 338,150 326,160" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 2: Receded FARTHER 3D Sphere -->
+  <g transform="translate(350, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+    <line x1="28" y1="68" x2="232" y2="68" stroke="#35483D" stroke-opacity="0.28" stroke-width="1.5"/>
+    <line x1="36" y1="194" x2="88" y2="68" stroke="#35483D" stroke-opacity="0.16" stroke-width="1.2"/>
+    <line x1="130" y1="194" x2="130" y2="68" stroke="#35483D" stroke-opacity="0.16" stroke-width="1.2"/>
+    <line x1="224" y1="194" x2="172" y2="68" stroke="#35483D" stroke-opacity="0.16" stroke-width="1.2"/>
+
+    <g transform="translate(56, 120)">
+      <ellipse cx="0" cy="28" rx="19" ry="4.5" fill="#35483D" fill-opacity="0.22"/>
+      <circle cx="0" cy="0" r="22" fill="#3E4642" stroke="#24322A" stroke-width="1.4"/>
+      <circle cx="-6" cy="-6" r="7.5" fill="#959D98" fill-opacity="0.38"/>
+    </g>
+    <g transform="translate(106, 120)">
+      <ellipse cx="0" cy="28" rx="19" ry="4.5" fill="#35483D" fill-opacity="0.22"/>
+      <circle cx="0" cy="0" r="22" fill="#3E4642" stroke="#24322A" stroke-width="1.4"/>
+      <circle cx="-6" cy="-6" r="7.5" fill="#959D98" fill-opacity="0.38"/>
+    </g>
+    <!-- FARTHER target sphere (higher near horizon, smaller) -->
+    <g transform="translate(156, 108)">
+      <ellipse cx="0" cy="23" rx="14" ry="3.5" fill="#35483D" fill-opacity="0.18"/>
+      <circle cx="0" cy="0" r="17" fill="#3E4642" stroke="#24322A" stroke-width="1.4"/>
+      <circle cx="-5" cy="-5" r="5.5" fill="#959D98" fill-opacity="0.38"/>
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#D94B35" stroke-width="2.5" stroke-dasharray="6 4"/>
+    </g>
+    <g transform="translate(206, 120)">
+      <ellipse cx="0" cy="28" rx="19" ry="4.5" fill="#35483D" fill-opacity="0.22"/>
+      <circle cx="0" cy="0" r="22" fill="#3E4642" stroke="#24322A" stroke-width="1.4"/>
+      <circle cx="-6" cy="-6" r="7.5" fill="#959D98" fill-opacity="0.38"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 624 150 L 656 150" stroke="#D94B35" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="646,140 658,150 646,160" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 3: Subtle Fine Depth Difference -->
+  <g transform="translate(670, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+    <line x1="28" y1="68" x2="232" y2="68" stroke="#35483D" stroke-opacity="0.28" stroke-width="1.5"/>
+    <line x1="36" y1="194" x2="88" y2="68" stroke="#35483D" stroke-opacity="0.16" stroke-width="1.2"/>
+    <line x1="130" y1="194" x2="130" y2="68" stroke="#35483D" stroke-opacity="0.16" stroke-width="1.2"/>
+    <line x1="224" y1="194" x2="172" y2="68" stroke="#35483D" stroke-opacity="0.16" stroke-width="1.2"/>
+
+    <g transform="translate(56, 118)">
+      <ellipse cx="0" cy="27" rx="18" ry="4.5" fill="#35483D" fill-opacity="0.22"/>
+      <circle cx="0" cy="0" r="21" fill="#3E4642" stroke="#24322A" stroke-width="1.4"/>
+      <circle cx="-6" cy="-6" r="7" fill="#959D98" fill-opacity="0.38"/>
+    </g>
+    <g transform="translate(106, 118)">
+      <ellipse cx="0" cy="27" rx="18" ry="4.5" fill="#35483D" fill-opacity="0.22"/>
+      <circle cx="0" cy="0" r="21" fill="#3E4642" stroke="#24322A" stroke-width="1.4"/>
+      <circle cx="-6" cy="-6" r="7" fill="#959D98" fill-opacity="0.38"/>
+    </g>
+    <g transform="translate(156, 118)">
+      <ellipse cx="0" cy="27" rx="18" ry="4.5" fill="#35483D" fill-opacity="0.22"/>
+      <circle cx="0" cy="0" r="21" fill="#3E4642" stroke="#24322A" stroke-width="1.4"/>
+      <circle cx="-6" cy="-6" r="7" fill="#959D98" fill-opacity="0.38"/>
+    </g>
+    <g transform="translate(206, 121)">
+      <ellipse cx="0" cy="29" rx="20" ry="5" fill="#35483D" fill-opacity="0.24"/>
+      <circle cx="0" cy="0" r="23.5" fill="#3E4642" stroke="#24322A" stroke-width="1.4"/>
+      <circle cx="-7" cy="-7" r="8" fill="#959D98" fill-opacity="0.38"/>
+      <circle cx="0" cy="0" r="29" fill="none" stroke="#D94B35" stroke-width="2" stroke-dasharray="6 4"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+    </g>
+  </g>
+</svg>

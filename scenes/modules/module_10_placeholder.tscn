@@ -1,0 +1,179 @@
+[gd_scene format=3 uid="uid://c33qe5a10difvc"]
+
+[ext_resource type="Script" path="res://scripts/modules/module_10_placeholder.gd" id="1_script"]
+[ext_resource type="Theme" uid="uid://c5q3xoryva001" path="res://resources/theme/oryva_theme.tres" id="2_theme"]
+[ext_resource type="Texture2D" path="res://assets/icons/home.svg" id="3_home"]
+[ext_resource type="Texture2D" path="res://assets/icons/exit.svg" id="4_exit"]
+[ext_resource type="Texture2D" path="res://assets/icons/timer_clock.svg" id="5_timer"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header"]
+bg_color = Color(0.0823529, 0.0941176, 0.105882, 1)
+border_width_bottom = 1
+border_color = Color(0.788235, 0.807843, 0.796078, 0.45)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+content_margin_left = 40.0
+content_margin_top = 32.0
+content_margin_right = 40.0
+content_margin_bottom = 32.0
+bg_color = Color(0.109804, 0.12549, 0.137255, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.788235, 0.807843, 0.796078, 0.6)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[node name="Module10Placeholder" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0666667, 0.0745098, 0.0823529, 1)
+
+[node name="HeaderPanel" type="Panel" parent="."]
+custom_minimum_size = Vector2(0, 68)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_header")
+
+[node name="HeaderHBox" type="HBoxContainer" parent="HeaderPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_right = -36.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="BackBtn" type="Button" parent="HeaderPanel/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(46, 42)
+layout_mode = 2
+size_flags_vertical = 4
+icon = ExtResource("3_home")
+icon_alignment = 1
+
+[node name="SpacerLeft" type="Control" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HeaderTitle" type="Label" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.886275, 0.898039, 0.890196, 1)
+theme_override_font_sizes/font_size = 18
+text = "ORYVA VISUAL ASSESSMENT BATTERY"
+vertical_alignment = 1
+
+[node name="SpacerRight" type="Control" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TimerContainer" type="HBoxContainer" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="TimerIcon" type="TextureRect" parent="HeaderPanel/HeaderHBox/TimerContainer"]
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("5_timer")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TimerLabel" type="Label" parent="HeaderPanel/HeaderHBox/TimerContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.658824, 0.85098, 0.211765, 1)
+theme_override_font_sizes/font_size = 17
+text = "25:00"
+vertical_alignment = 1
+
+[node name="ExitBtn" type="Button" parent="HeaderPanel/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(46, 42)
+layout_mode = 2
+size_flags_vertical = 4
+icon = ExtResource("4_exit")
+icon_alignment = 1
+
+[node name="CenterArea" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="CenterArea"]
+custom_minimum_size = Vector2(840, 440)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="VBox" type="VBoxContainer" parent="CenterArea/Card"]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Title" type="Label" parent="CenterArea/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 30
+text = "MODULE 10 – FINAL BATTERY MODULE"
+horizontal_alignment = 1
+
+[node name="StatusTag" type="Label" parent="CenterArea/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.788235, 0.807843, 0.796078, 1)
+theme_override_font_sizes/font_size = 18
+text = "Temporary Placeholder (Awaiting Next Assessment Step)"
+horizontal_alignment = 1
+
+[node name="Desc" type="Label" parent="CenterArea/Card/VBox"]
+custom_minimum_size = Vector2(720, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.788235, 0.807843, 0.796078, 1)
+theme_override_font_sizes/font_size = 15
+text = "Modules 01 through 09 (Contrast Sensitivity, Near-Far Quickness, Target Capture, Depth Sensitivity, Perception Span, Multiple Object Tracking, Reaction Time, Peripheral Reaction, and Go / No-Go) have been completed successfully. Assessment data is safely stored in the active session and the persistent 25-minute timer continues."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="ButtonsHBox" type="HBoxContainer" parent="CenterArea/Card/VBox"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="BackToM9Btn" type="Button" parent="CenterArea/Card/VBox/ButtonsHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(280, 52)
+layout_mode = 2
+text = "BACK TO MODULE 9"
+
+[node name="ReturnWelcomeBtn" type="Button" parent="CenterArea/Card/VBox/ButtonsHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(280, 52)
+layout_mode = 2
+text = "RETURN TO WELCOME SCREEN"

@@ -1,0 +1,486 @@
+[gd_scene format=3 uid="uid://df7w8results001"]
+
+[ext_resource type="Script" path="res://scripts/assessment/assessment_results.gd" id="1_script"]
+[ext_resource type="Theme" uid="uid://c5q3xoryva001" path="res://resources/theme/oryva_theme.tres" id="2_theme"]
+[ext_resource type="Texture2D" path="res://assets/images/oryva_logo_login.svg" id="3_logo"]
+[ext_resource type="Texture2D" path="res://assets/icons/exit_cream.svg" id="4_exit"]
+[ext_resource type="Script" path="res://scripts/ui/radar_chart.gd" id="5_radar"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header"]
+bg_color = Color(0.207843, 0.282353, 0.239216, 1)
+border_width_bottom = 1
+border_color = Color(0.141176, 0.196078, 0.164706, 1)
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header_icon_btn"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.152941, 0.215686, 0.180392, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.4)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header_icon_btn_hover"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.247059, 0.333333, 0.286275, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.85)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metric_card"]
+content_margin_left = 20.0
+content_margin_top = 12.0
+content_margin_right = 20.0
+content_margin_bottom = 12.0
+bg_color = Color(0.207843, 0.282353, 0.239216, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.141176, 0.196078, 0.164706, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel_card"]
+content_margin_left = 24.0
+content_margin_top = 20.0
+content_margin_right = 24.0
+content_margin_bottom = 20.0
+bg_color = Color(0.207843, 0.282353, 0.239216, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.141176, 0.196078, 0.164706, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_primary_btn"]
+content_margin_left = 36.0
+content_margin_top = 14.0
+content_margin_right = 36.0
+content_margin_bottom = 14.0
+bg_color = Color(0.85098, 0.294118, 0.207843, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_primary_btn_hover"]
+content_margin_left = 36.0
+content_margin_top = 14.0
+content_margin_right = 36.0
+content_margin_bottom = 14.0
+bg_color = Color(0.894118, 0.356863, 0.27451, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_secondary_btn"]
+content_margin_left = 28.0
+content_margin_top = 14.0
+content_margin_right = 28.0
+content_margin_bottom = 14.0
+bg_color = Color(0.207843, 0.282353, 0.239216, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.141176, 0.196078, 0.164706, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_secondary_btn_hover"]
+content_margin_left = 28.0
+content_margin_top = 14.0
+content_margin_right = 28.0
+content_margin_bottom = 14.0
+bg_color = Color(0.247059, 0.333333, 0.286275, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.85098, 0.294118, 0.207843, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+shadow_size = 0
+
+[node name="AssessmentResults" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.945098, 0.898039, 0.807843, 1)
+
+[node name="HeaderPanel" type="Panel" parent="."]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 72.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_header")
+
+[node name="HeaderHBox" type="HBoxContainer" parent="HeaderPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = -240.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="BrandingHBox" type="HBoxContainer" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="LogoIcon" type="TextureRect" parent="HeaderPanel/HeaderHBox/BrandingHBox"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("3_logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BrandLabel" type="Label" parent="HeaderPanel/HeaderHBox/BrandingHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 22
+text = "ORIVA"
+vertical_alignment = 1
+
+[node name="SpacerRight" type="Control" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ExitBtn" type="Button" parent="HeaderPanel/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(46, 42)
+layout_mode = 2
+size_flags_vertical = 4
+tooltip_text = "Sign Out"
+theme_override_styles/normal = SubResource("StyleBoxFlat_header_icon_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_header_icon_btn_hover")
+icon = ExtResource("4_exit")
+icon_alignment = 1
+
+[node name="MainVBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 64.0
+offset_top = 88.0
+offset_right = -64.0
+offset_bottom = -32.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="TitleGroup" type="VBoxContainer" parent="MainVBox"]
+layout_mode = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="ReportTitle" type="Label" parent="MainVBox/TitleGroup"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.207843, 0.282353, 0.239216, 1)
+theme_override_font_sizes/font_size = 28
+text = "ASSESSMENT BATTERY SUMMARY"
+horizontal_alignment = 1
+
+[node name="CandidateNameLabel" type="Label" parent="MainVBox/TitleGroup"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.141176, 0.196078, 0.164706, 1)
+theme_override_font_sizes/font_size = 16
+text = "Candidate • ORIVA Performance Center"
+horizontal_alignment = 1
+
+[node name="SessionIdLabel" type="Label" parent="MainVBox/TitleGroup"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.207843, 0.282353, 0.239216, 0.78)
+theme_override_font_sizes/font_size = 13
+text = "Session ID: --"
+horizontal_alignment = 1
+
+[node name="MetricsHBox" type="HBoxContainer" parent="MainVBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="AccuracyCard" type="PanelContainer" parent="MainVBox/MetricsHBox"]
+custom_minimum_size = Vector2(270, 56)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_metric_card")
+
+[node name="VBox" type="VBoxContainer" parent="MainVBox/MetricsHBox/AccuracyCard"]
+layout_mode = 2
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Sub" type="Label" parent="MainVBox/MetricsHBox/AccuracyCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 0.78)
+theme_override_font_sizes/font_size = 11
+text = "BATTERY ACCURACY INDEX"
+horizontal_alignment = 1
+
+[node name="OverallAccuracyLabel" type="Label" parent="MainVBox/MetricsHBox/AccuracyCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_font_sizes/font_size = 20
+text = "96.4%"
+horizontal_alignment = 1
+
+[node name="ModulesCard" type="PanelContainer" parent="MainVBox/MetricsHBox"]
+custom_minimum_size = Vector2(250, 56)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_metric_card")
+
+[node name="VBox" type="VBoxContainer" parent="MainVBox/MetricsHBox/ModulesCard"]
+layout_mode = 2
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Sub" type="Label" parent="MainVBox/MetricsHBox/ModulesCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 0.78)
+theme_override_font_sizes/font_size = 11
+text = "MODULES COMPLETED"
+horizontal_alignment = 1
+
+[node name="ModulesCompletedLabel" type="Label" parent="MainVBox/MetricsHBox/ModulesCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_font_sizes/font_size = 20
+text = "10 / 10"
+horizontal_alignment = 1
+
+[node name="TimeCard" type="PanelContainer" parent="MainVBox/MetricsHBox"]
+custom_minimum_size = Vector2(250, 56)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_metric_card")
+
+[node name="VBox" type="VBoxContainer" parent="MainVBox/MetricsHBox/TimeCard"]
+layout_mode = 2
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Sub" type="Label" parent="MainVBox/MetricsHBox/TimeCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 0.78)
+theme_override_font_sizes/font_size = 11
+text = "ASSESSMENT TIME"
+horizontal_alignment = 1
+
+[node name="TotalTimeLabel" type="Label" parent="MainVBox/MetricsHBox/TimeCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_font_sizes/font_size = 20
+text = "18:42"
+horizontal_alignment = 1
+
+[node name="StrengthCard" type="PanelContainer" parent="MainVBox/MetricsHBox"]
+custom_minimum_size = Vector2(360, 56)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_metric_card")
+
+[node name="VBox" type="VBoxContainer" parent="MainVBox/MetricsHBox/StrengthCard"]
+layout_mode = 2
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Sub" type="Label" parent="MainVBox/MetricsHBox/StrengthCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85098, 0.294118, 0.207843, 1)
+theme_override_font_sizes/font_size = 11
+text = "★ PEAK PERFORMANCE AREA"
+horizontal_alignment = 1
+
+[node name="TopStrengthLabel" type="Label" parent="MainVBox/MetricsHBox/StrengthCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_font_sizes/font_size = 17
+text = "--"
+horizontal_alignment = 1
+
+[node name="BodyHBox" type="HBoxContainer" parent="MainVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 18
+
+[node name="RadarPanel" type="PanelContainer" parent="MainVBox/BodyHBox"]
+custom_minimum_size = Vector2(670, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel_card")
+
+[node name="RadarVBox" type="VBoxContainer" parent="MainVBox/BodyHBox/RadarPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="RadarHeader" type="Label" parent="MainVBox/BodyHBox/RadarPanel/RadarVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 16
+text = "10-AXIS SENSORY PERFORMANCE PROFILE"
+horizontal_alignment = 1
+
+[node name="RadarCenter" type="CenterContainer" parent="MainVBox/BodyHBox/RadarPanel/RadarVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="RadarChart" type="Control" parent="MainVBox/BodyHBox/RadarPanel/RadarVBox/RadarCenter"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 500)
+layout_mode = 2
+script = ExtResource("5_radar")
+
+[node name="LegendHBox" type="HBoxContainer" parent="MainVBox/BodyHBox/RadarPanel/RadarVBox"]
+layout_mode = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="Leg1" type="Label" parent="MainVBox/BodyHBox/RadarPanel/RadarVBox/LegendHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 12
+text = "■ Recorded Profile"
+
+[node name="Leg2" type="Label" parent="MainVBox/BodyHBox/RadarPanel/RadarVBox/LegendHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85098, 0.294118, 0.207843, 1)
+theme_override_font_sizes/font_size = 12
+text = "★ Peak Score"
+
+[node name="Leg3" type="Label" parent="MainVBox/BodyHBox/RadarPanel/RadarVBox/LegendHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 0.65)
+theme_override_font_sizes/font_size = 12
+text = "○ Reference Rings (20–100%)"
+
+[node name="ScorecardPanel" type="PanelContainer" parent="MainVBox/BodyHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel_card")
+
+[node name="ScorecardVBoxOuter" type="VBoxContainer" parent="MainVBox/BodyHBox/ScorecardPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ScorecardHeaderHBox" type="HBoxContainer" parent="MainVBox/BodyHBox/ScorecardPanel/ScorecardVBoxOuter"]
+layout_mode = 2
+
+[node name="HeaderTitle" type="Label" parent="MainVBox/BodyHBox/ScorecardPanel/ScorecardVBoxOuter/ScorecardHeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 16
+text = "MODULE PROGRESSION & METRICS"
+
+[node name="HeaderLegend" type="Label" parent="MainVBox/BodyHBox/ScorecardPanel/ScorecardVBoxOuter/ScorecardHeaderHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 0.65)
+theme_override_font_sizes/font_size = 12
+text = "Recorded Measurements"
+
+[node name="ScorecardScroll" type="ScrollContainer" parent="MainVBox/BodyHBox/ScorecardPanel/ScorecardVBoxOuter"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="ScorecardContainer" type="VBoxContainer" parent="MainVBox/BodyHBox/ScorecardPanel/ScorecardVBoxOuter/ScorecardScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 6
+
+[node name="ButtonsHBox" type="HBoxContainer" parent="MainVBox"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="ExportReportBtn" type="Button" parent="MainVBox/ButtonsHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 56)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_colors/font_hover_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_font_sizes/font_size = 17
+theme_override_styles/normal = SubResource("StyleBoxFlat_secondary_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_secondary_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_secondary_btn_hover")
+text = "EXPORT REPORT"
+
+[node name="ReturnDashboardBtn" type="Button" parent="MainVBox/ButtonsHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(320, 56)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_pressed_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_hover_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_focus_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_primary_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_primary_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_primary_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_primary_btn_hover")
+text = "RETURN TO DASHBOARD"

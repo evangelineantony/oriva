@@ -1,0 +1,479 @@
+[gd_scene format=3 uid="uid://cqxnj3rg818ac"]
+
+[ext_resource type="Script" path="res://scripts/assessment/demographic_step_a.gd" id="1_script"]
+[ext_resource type="Theme" uid="uid://c5q3xoryva001" path="res://resources/theme/oryva_theme.tres" id="2_theme"]
+[ext_resource type="Texture2D" path="res://assets/images/oryva_logo_login.svg" id="3_logo"]
+[ext_resource type="Texture2D" path="res://assets/icons/user_cream.svg" id="4_user"]
+[ext_resource type="Texture2D" path="res://assets/icons/exit_cream.svg" id="5_exit"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header"]
+bg_color = Color(0.207843, 0.282353, 0.239216, 1)
+border_width_bottom = 1
+border_color = Color(0.141176, 0.196078, 0.164706, 1)
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header_icon_btn"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.152941, 0.215686, 0.180392, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.4)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header_icon_btn_hover"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.247059, 0.333333, 0.286275, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.945098, 0.898039, 0.807843, 0.85)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_divider"]
+thickness = 1
+color = Color(0.207843, 0.282353, 0.239216, 0.25)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_input"]
+content_margin_left = 16.0
+content_margin_top = 12.0
+content_margin_right = 16.0
+content_margin_bottom = 12.0
+bg_color = Color(0.980392, 0.956863, 0.909804, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.207843, 0.282353, 0.239216, 0.55)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_input_focus"]
+content_margin_left = 16.0
+content_margin_top = 12.0
+content_margin_right = 16.0
+content_margin_bottom = 12.0
+bg_color = Color(0.992157, 0.976471, 0.945098, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.85098, 0.294118, 0.207843, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_unit_box"]
+bg_color = Color(0.207843, 0.282353, 0.239216, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_error_box"]
+content_margin_left = 16.0
+content_margin_top = 12.0
+content_margin_right = 16.0
+content_margin_bottom = 12.0
+bg_color = Color(0.239216, 0.12549, 0.109804, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.85098, 0.294118, 0.207843, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_back_normal"]
+content_margin_left = 24.0
+content_margin_top = 14.0
+content_margin_right = 24.0
+content_margin_bottom = 14.0
+bg_color = Color(0.207843, 0.282353, 0.239216, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.141176, 0.196078, 0.164706, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_back_hover"]
+content_margin_left = 24.0
+content_margin_top = 14.0
+content_margin_right = 24.0
+content_margin_bottom = 14.0
+bg_color = Color(0.152941, 0.215686, 0.180392, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.141176, 0.196078, 0.164706, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_continue_normal"]
+content_margin_left = 24.0
+content_margin_top = 14.0
+content_margin_right = 24.0
+content_margin_bottom = 14.0
+bg_color = Color(0.85098, 0.294118, 0.207843, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_continue_hover"]
+content_margin_left = 24.0
+content_margin_top = 14.0
+content_margin_right = 24.0
+content_margin_bottom = 14.0
+bg_color = Color(0.894118, 0.356863, 0.27451, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_size = 0
+
+[node name="DemographicStepA" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.945098, 0.898039, 0.807843, 1)
+
+[node name="HeaderPanel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 72.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_header")
+
+[node name="HeaderHBox" type="HBoxContainer" parent="HeaderPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_right = -240.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="HeaderLeftHBox" type="HBoxContainer" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="UserBtn" type="Button" parent="HeaderPanel/HeaderHBox/HeaderLeftHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(44, 42)
+layout_mode = 2
+size_flags_vertical = 4
+tooltip_text = "Return to Welcome Screen"
+theme_override_styles/normal = SubResource("StyleBoxFlat_header_icon_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_header_icon_btn_hover")
+icon = ExtResource("4_user")
+icon_alignment = 1
+
+[node name="HeaderParticipantLabel" type="Label" parent="HeaderPanel/HeaderHBox/HeaderLeftHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 16
+text = "Operator"
+vertical_alignment = 1
+
+[node name="SpacerLeft" type="Control" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HeaderCenterHBox" type="HBoxContainer" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="HeaderLogo" type="TextureRect" parent="HeaderPanel/HeaderHBox/HeaderCenterHBox"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("3_logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HeaderWordmark" type="Label" parent="HeaderPanel/HeaderHBox/HeaderCenterHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 22
+text = "ORIVA"
+vertical_alignment = 1
+
+[node name="SpacerRight" type="Control" parent="HeaderPanel/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ExitBtn" type="Button" parent="HeaderPanel/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(44, 42)
+layout_mode = 2
+size_flags_vertical = 4
+tooltip_text = "Log Out"
+theme_override_styles/normal = SubResource("StyleBoxFlat_header_icon_btn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_header_icon_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_header_icon_btn_hover")
+icon = ExtResource("5_exit")
+icon_alignment = 1
+
+[node name="MainContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 72.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="FormColumn" type="VBoxContainer" parent="MainContainer"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_constants/separation = 22
+
+[node name="StepHeaderVBox" type="VBoxContainer" parent="MainContainer/FormColumn"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="StepLabel" type="Label" parent="MainContainer/FormColumn/StepHeaderVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85098, 0.294118, 0.207843, 1)
+theme_override_font_sizes/font_size = 15
+text = "STEP 1 OF 4"
+horizontal_alignment = 1
+
+[node name="ProgressSegments" type="HBoxContainer" parent="MainContainer/FormColumn/StepHeaderVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Seg1" type="ColorRect" parent="MainContainer/FormColumn/StepHeaderVBox/ProgressSegments"]
+custom_minimum_size = Vector2(0, 6)
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.85098, 0.294118, 0.207843, 1)
+
+[node name="Seg2" type="ColorRect" parent="MainContainer/FormColumn/StepHeaderVBox/ProgressSegments"]
+custom_minimum_size = Vector2(0, 6)
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.207843, 0.282353, 0.239216, 0.22)
+
+[node name="Seg3" type="ColorRect" parent="MainContainer/FormColumn/StepHeaderVBox/ProgressSegments"]
+custom_minimum_size = Vector2(0, 6)
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.207843, 0.282353, 0.239216, 0.22)
+
+[node name="Seg4" type="ColorRect" parent="MainContainer/FormColumn/StepHeaderVBox/ProgressSegments"]
+custom_minimum_size = Vector2(0, 6)
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.207843, 0.282353, 0.239216, 0.22)
+
+[node name="SectionHeading" type="Label" parent="MainContainer/FormColumn/StepHeaderVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.207843, 0.282353, 0.239216, 1)
+theme_override_font_sizes/font_size = 34
+text = "PERSONAL INFORMATION"
+horizontal_alignment = 1
+
+[node name="Divider" type="HSeparator" parent="MainContainer/FormColumn"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxFlat_divider")
+
+[node name="NameGroup" type="VBoxContainer" parent="MainContainer/FormColumn"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NameFieldLabel" type="Label" parent="MainContainer/FormColumn/NameGroup"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.207843, 0.282353, 0.239216, 1)
+theme_override_font_sizes/font_size = 14
+text = "NAME *"
+
+[node name="NameInput" type="LineEdit" parent="MainContainer/FormColumn/NameGroup"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.141176, 0.196078, 0.164706, 1)
+theme_override_colors/font_placeholder_color = Color(0.45098, 0.509804, 0.47451, 1)
+theme_override_colors/caret_color = Color(0.85098, 0.294118, 0.207843, 1)
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_input")
+theme_override_styles/focus = SubResource("StyleBoxFlat_input_focus")
+placeholder_text = "Enter full name"
+
+[node name="AgeGroup" type="VBoxContainer" parent="MainContainer/FormColumn"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="AgeFieldLabel" type="Label" parent="MainContainer/FormColumn/AgeGroup"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.207843, 0.282353, 0.239216, 1)
+theme_override_font_sizes/font_size = 14
+text = "AGE *"
+
+[node name="AgeHBox" type="HBoxContainer" parent="MainContainer/FormColumn/AgeGroup"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="AgeInput" type="LineEdit" parent="MainContainer/FormColumn/AgeGroup/AgeHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.141176, 0.196078, 0.164706, 1)
+theme_override_colors/font_placeholder_color = Color(0.45098, 0.509804, 0.47451, 1)
+theme_override_colors/caret_color = Color(0.85098, 0.294118, 0.207843, 1)
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_input")
+theme_override_styles/focus = SubResource("StyleBoxFlat_input_focus")
+placeholder_text = "Enter age"
+max_length = 3
+virtual_keyboard_type = 2
+
+[node name="AgeUnitPanel" type="PanelContainer" parent="MainContainer/FormColumn/AgeGroup/AgeHBox"]
+custom_minimum_size = Vector2(82, 60)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_unit_box")
+
+[node name="AgeUnitLabel" type="Label" parent="MainContainer/FormColumn/AgeGroup/AgeHBox/AgeUnitPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 17
+text = "yrs"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GenderGroup" type="VBoxContainer" parent="MainContainer/FormColumn"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="GenderFieldLabel" type="Label" parent="MainContainer/FormColumn/GenderGroup"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.207843, 0.282353, 0.239216, 1)
+theme_override_font_sizes/font_size = 14
+text = "GENDER *"
+
+[node name="GenderHBox" type="HBoxContainer" parent="MainContainer/FormColumn/GenderGroup"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="GenderMaleBtn" type="Button" parent="MainContainer/FormColumn/GenderGroup/GenderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+text = "Male"
+
+[node name="GenderFemaleBtn" type="Button" parent="MainContainer/FormColumn/GenderGroup/GenderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+text = "Female"
+
+[node name="ValidationErrorPanel" type="PanelContainer" parent="MainContainer/FormColumn"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_error_box")
+
+[node name="ValidationErrorLabel" type="Label" parent="MainContainer/FormColumn/ValidationErrorPanel"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_font_sizes/font_size = 16
+text = "Please complete all required fields."
+autowrap_mode = 2
+
+[node name="ButtonsHBox" type="HBoxContainer" parent="MainContainer/FormColumn"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="BackBtn" type="Button" parent="MainContainer/FormColumn/ButtonsHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.807843, 1)
+theme_override_colors/font_hover_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("StyleBoxFlat_back_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_back_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_back_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_back_hover")
+text = "BACK"
+
+[node name="ContinueBtn" type="Button" parent="MainContainer/FormColumn/ButtonsHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.980392, 0.956863, 0.909804, 1)
+theme_override_colors/font_hover_color = Color(1, 0.99, 0.96, 1)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("StyleBoxFlat_continue_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_continue_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_continue_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_continue_hover")
+text = "CONTINUE"

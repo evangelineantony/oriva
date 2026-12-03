@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" width="520" height="120">
+  <defs>
+    <linearGradient id="emblemGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9CECB"/>
+      <stop offset="100%" stop-color="#9FA5A1"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B8E452"/>
+      <stop offset="100%" stop-color="#A8D936"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Geometric Iris / Optical Emblem -->
+  <g transform="translate(10, 10)">
+    <!-- Outer concentric target ring -->
+    <circle cx="50" cy="50" r="46" fill="none" stroke="#C9CECB" stroke-opacity="0.45" stroke-width="2.5" stroke-dasharray="4 6"/>
+    <!-- Middle ring -->
+    <circle cx="50" cy="50" r="36" fill="none" stroke="url(#emblemGrad)" stroke-width="3"/>
+    
+    <!-- Optical Crosshairs -->
+    <line x1="50" y1="6" x2="50" y2="20" stroke="#C9CECB" stroke-width="3" stroke-linecap="round"/>
+    <line x1="50" y1="80" x2="50" y2="94" stroke="#C9CECB" stroke-width="3" stroke-linecap="round"/>
+    <line x1="6" y1="50" x2="20" y2="50" stroke="#C9CECB" stroke-width="3" stroke-linecap="round"/>
+    <line x1="80" y1="50" x2="94" y2="50" stroke="#C9CECB" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Central Diamond / Pupil Focus -->
+    <polygon points="50,28 68,50 50,72 32,50" fill="url(#accentGrad)" opacity="0.95"/>
+    <circle cx="50" cy="50" r="7" fill="#111315"/>
+    <circle cx="48" cy="48" r="2.5" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Wordmark: ORYVA -->
+  <text x="135" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="900" letter-spacing="12" fill="#F8FAFC">ORYVA</text>
+  
+  <!-- Subtitle / Tagline -->
+  <text x="138" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="4" fill="#C9CECB">VISUAL PERFORMANCE SYSTEM</text>
+  
+  <!-- Subtle clinical divider -->
+  <line x1="138" y1="76" x2="480" y2="76" stroke="#C9CECB" stroke-opacity="0.35" stroke-width="1.5"/>
+</svg>

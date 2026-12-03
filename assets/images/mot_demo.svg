@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300">
+  <!-- ORIVA Module 6: Multiple Object Tracking 3-Stage Illustration (60:30:10 palette, zero SVG text) -->
+
+  <!-- Stage 1: Highlight Targets -->
+  <g transform="translate(30, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+
+    <!-- Targets (Highlighted in Sriracha Red) -->
+    <g transform="translate(76, 72)">
+      <circle cx="0" cy="0" r="22" fill="#D94B35" stroke="#24322A" stroke-width="2"/>
+      <circle cx="0" cy="0" r="7" fill="#F1E5CE"/>
+      <circle cx="0" cy="0" r="28" fill="none" stroke="#D94B35" stroke-width="2.5" stroke-dasharray="5 3"/>
+    </g>
+    <g transform="translate(182, 152)">
+      <circle cx="0" cy="0" r="22" fill="#D94B35" stroke="#24322A" stroke-width="2"/>
+      <circle cx="0" cy="0" r="7" fill="#F1E5CE"/>
+      <circle cx="0" cy="0" r="28" fill="none" stroke="#D94B35" stroke-width="2.5" stroke-dasharray="5 3"/>
+    </g>
+
+    <!-- Neutral Distractor Spheres -->
+    <g transform="translate(182, 66)">
+      <circle cx="0" cy="0" r="20" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+      <circle cx="0" cy="0" r="6" fill="#F1E5CE"/>
+    </g>
+    <g transform="translate(72, 154)">
+      <circle cx="0" cy="0" r="20" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+      <circle cx="0" cy="0" r="6" fill="#F1E5CE"/>
+    </g>
+    <g transform="translate(130, 112)">
+      <circle cx="0" cy="0" r="20" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+      <circle cx="0" cy="0" r="6" fill="#F1E5CE"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 304 150 L 336 150" stroke="#D94B35" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="326,140 338,150 326,160" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 2: Unpredictable Crossing Motion (All Spheres Identical) -->
+  <g transform="translate(350, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+
+    <!-- Curved Trajectory Guides -->
+    <path d="M 60 66 Q 130 34 192 148" fill="none" stroke="#35483D" stroke-opacity="0.30" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <path d="M 190 156 Q 120 184 74 74" fill="none" stroke="#35483D" stroke-opacity="0.30" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <path d="M 74 158 Q 140 94 182 64" fill="none" stroke="#35483D" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="4 4"/>
+
+    <!-- Visually Identical Moving Spheres -->
+    <g transform="translate(86, 62)"><circle cx="0" cy="0" r="20" fill="#35483D" stroke="#24322A" stroke-width="2"/><circle cx="0" cy="0" r="6" fill="#F1E5CE"/></g>
+    <g transform="translate(182, 64)"><circle cx="0" cy="0" r="20" fill="#35483D" stroke="#24322A" stroke-width="2"/><circle cx="0" cy="0" r="6" fill="#F1E5CE"/></g>
+    <g transform="translate(132, 114)"><circle cx="0" cy="0" r="20" fill="#35483D" stroke="#24322A" stroke-width="2"/><circle cx="0" cy="0" r="6" fill="#F1E5CE"/></g>
+    <g transform="translate(74, 158)"><circle cx="0" cy="0" r="20" fill="#35483D" stroke="#24322A" stroke-width="2"/><circle cx="0" cy="0" r="6" fill="#F1E5CE"/></g>
+    <g transform="translate(190, 152)"><circle cx="0" cy="0" r="20" fill="#35483D" stroke="#24322A" stroke-width="2"/><circle cx="0" cy="0" r="6" fill="#F1E5CE"/></g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 624 150 L 656 150" stroke="#D94B35" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="646,140 658,150 646,160" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 3: Select Original Tracked Targets -->
+  <g transform="translate(670, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+
+    <g transform="translate(68, 70)"><circle cx="0" cy="0" r="20" fill="#35483D" stroke="#24322A" stroke-width="2"/><circle cx="0" cy="0" r="6" fill="#F1E5CE"/></g>
+    <g transform="translate(184, 70)"><circle cx="0" cy="0" r="22" fill="#D94B35" stroke="#24322A" stroke-width="2"/><circle cx="0" cy="0" r="7" fill="#F1E5CE"/></g>
+    <g transform="translate(132, 118)"><circle cx="0" cy="0" r="20" fill="#35483D" stroke="#24322A" stroke-width="2"/><circle cx="0" cy="0" r="6" fill="#F1E5CE"/></g>
+    <g transform="translate(76, 158)"><circle cx="0" cy="0" r="22" fill="#D94B35" stroke="#24322A" stroke-width="2"/><circle cx="0" cy="0" r="7" fill="#F1E5CE"/></g>
+    <g transform="translate(186, 156)"><circle cx="0" cy="0" r="20" fill="#35483D" stroke="#24322A" stroke-width="2"/><circle cx="0" cy="0" r="6" fill="#F1E5CE"/></g>
+
+    <g transform="translate(94, 166) rotate(22)">
+      <path d="M -7,0 C -7,-9 7,-9 7,0 L 8,40 C 8,46 -8,46 -8,40 Z" fill="#F1E5CE" stroke="#24322A" stroke-width="2"/>
+      <ellipse cx="0" cy="-2" rx="3.5" ry="4.5" fill="#D94B35"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+    </g>
+  </g>
+</svg>

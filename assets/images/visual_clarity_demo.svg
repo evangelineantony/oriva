@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260">
+  <!-- Pure Vector Landolt C Orientation Guide (ORIVA 60:30:10 Cream / Juniper / Sriracha, zero SVG text) -->
+
+  <!-- Card 1: UP -->
+  <g transform="translate(20, 20)">
+    <rect width="190" height="220" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="14" y="14" width="162" height="156" rx="4" fill="#F1E5CE"/>
+    <path d="M 76 74 A 42 42 0 1 0 114 74" fill="none" stroke="#141816" stroke-width="17" stroke-linecap="butt"/>
+    <path d="M 95 52 L 95 24 M 84 35 L 95 24 L 106 35" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="62" y="186" width="66" height="10" rx="2" fill="#D94B35"/>
+  </g>
+
+  <!-- Card 2: RIGHT -->
+  <g transform="translate(236, 20)">
+    <rect width="190" height="220" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="14" y="14" width="162" height="156" rx="4" fill="#F1E5CE"/>
+    <path d="M 129 89 A 42 42 0 1 0 129 127" fill="none" stroke="#141816" stroke-width="17" stroke-linecap="butt"/>
+    <path d="M 136 108 L 166 108 M 155 97 L 166 108 L 155 119" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="62" y="186" width="66" height="10" rx="2" fill="#D94B35"/>
+  </g>
+
+  <!-- Card 3: DOWN -->
+  <g transform="translate(452, 20)">
+    <rect width="190" height="220" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="14" y="14" width="162" height="156" rx="4" fill="#F1E5CE"/>
+    <path d="M 114 118 A 42 42 0 1 0 76 118" fill="none" stroke="#141816" stroke-width="17" stroke-linecap="butt"/>
+    <path d="M 95 130 L 95 158 M 84 147 L 95 158 L 106 147" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="62" y="186" width="66" height="10" rx="2" fill="#D94B35"/>
+  </g>
+
+  <!-- Card 4: LEFT -->
+  <g transform="translate(668, 20)">
+    <rect width="190" height="220" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="14" y="14" width="162" height="156" rx="4" fill="#F1E5CE"/>
+    <path d="M 61 127 A 42 42 0 1 0 61 89" fill="none" stroke="#141816" stroke-width="17" stroke-linecap="butt"/>
+    <path d="M 54 108 L 24 108 M 35 97 L 24 108 L 35 119" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="62" y="186" width="66" height="10" rx="2" fill="#D94B35"/>
+  </g>
+</svg>

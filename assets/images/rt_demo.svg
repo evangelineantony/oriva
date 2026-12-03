@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300">
+  <!-- ORIVA Module 7: Two-Ring Lift & Replace Reaction Time Illustration (60:30:10 palette, zero SVG text) -->
+
+  <!-- Stage 1: Touch & Hold Ready Ring -->
+  <g transform="translate(30, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+
+    <!-- Left Ring (Held Solid Juniper) -->
+    <g transform="translate(80, 112)">
+      <circle cx="0" cy="0" r="36" fill="#35483D" stroke="#24322A" stroke-width="4"/>
+      <circle cx="0" cy="0" r="14" fill="#F1E5CE"/>
+    </g>
+    <!-- Right Ring (Idle Outline) -->
+    <g transform="translate(180, 112)">
+      <circle cx="0" cy="0" r="36" fill="none" stroke="#35483D" stroke-width="5"/>
+      <circle cx="0" cy="0" r="10" fill="#35483D" fill-opacity="0.35"/>
+    </g>
+
+    <!-- Hold Finger -->
+    <g transform="translate(88, 128) rotate(18)">
+      <path d="M -7,0 C -7,-9 7,-9 7,0 L 8,40 C 8,46 -8,46 -8,40 Z" fill="#F1E5CE" stroke="#24322A" stroke-width="2"/>
+      <ellipse cx="0" cy="-2" rx="3.5" ry="4.5" fill="#35483D"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 304 150 L 336 150" stroke="#D94B35" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="326,140 338,150 326,160" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 2: Stimulus Ring Turns RED -->
+  <g transform="translate(350, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+
+    <g transform="translate(80, 112)">
+      <circle cx="0" cy="0" r="36" fill="#35483D" stroke="#24322A" stroke-width="4"/>
+      <circle cx="0" cy="0" r="14" fill="#F1E5CE"/>
+    </g>
+    <!-- Stimulus Onset: Right Ring Bright Sriracha Red -->
+    <g transform="translate(180, 112)">
+      <circle cx="0" cy="0" r="42" fill="none" stroke="#D94B35" stroke-opacity="0.4" stroke-width="3"/>
+      <circle cx="0" cy="0" r="36" fill="#D94B35" stroke="#24322A" stroke-width="3"/>
+      <circle cx="0" cy="0" r="12" fill="#F1E5CE"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 624 150 L 656 150" stroke="#D94B35" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="646,140 658,150 646,160" fill="none" stroke="#D94B35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 3: Lift & Replace onto RED Stimulus Ring -->
+  <g transform="translate(670, 14)">
+    <rect x="0" y="0" width="260" height="272" rx="4" fill="#35483D" stroke="#24322A" stroke-width="2"/>
+    <rect x="18" y="18" width="224" height="190" rx="4" fill="#F1E5CE"/>
+
+    <g transform="translate(80, 112)">
+      <circle cx="0" cy="0" r="36" fill="none" stroke="#35483D" stroke-width="5"/>
+      <circle cx="0" cy="0" r="10" fill="#35483D" fill-opacity="0.35"/>
+    </g>
+    <!-- Arc Motion Left -> Right -->
+    <path d="M 80 66 Q 130 34 180 66" fill="none" stroke="#D94B35" stroke-width="3" stroke-dasharray="5 3"/>
+    <polyline points="172,56 181,66 168,69" fill="none" stroke="#D94B35" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g transform="translate(180, 112)">
+      <circle cx="0" cy="0" r="36" fill="#D94B35" stroke="#24322A" stroke-width="3"/>
+      <circle cx="0" cy="0" r="12" fill="#F1E5CE"/>
+    </g>
+    <g transform="translate(188, 128) rotate(18)">
+      <path d="M -7,0 C -7,-9 7,-9 7,0 L 8,40 C 8,46 -8,46 -8,40 Z" fill="#F1E5CE" stroke="#24322A" stroke-width="2"/>
+      <ellipse cx="0" cy="-2" rx="3.5" ry="4.5" fill="#D94B35"/>
+    </g>
+
+    <g transform="translate(86, 232)">
+      <rect x="0" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="32" y="0" width="24" height="10" rx="2" fill="#F1E5CE" fill-opacity="0.45"/>
+      <rect x="64" y="0" width="24" height="10" rx="2" fill="#D94B35"/>
+    </g>
+  </g>
+</svg>
